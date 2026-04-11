@@ -773,6 +773,13 @@ body {
   height: 50px;
 }
 
+/* --- Body scroll lock when menu open --- */
+body.menu-open {
+  overflow: hidden;
+  position: fixed;
+  width: 100%;
+}
+
 /* --- Mobile Menu Modern --- */
 .mob-menu-container {
   backdrop-filter: blur(20px);
@@ -791,11 +798,7 @@ body {
 }
 
 .mob-menu__close-button {
-  transition: all var(--cw-transition-fast);
-}
-
-.mob-menu__close-button:hover {
-  transform: rotate(90deg);
+  display: none !important;
 }
 
 /* =============================================
