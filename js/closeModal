@@ -1,16 +1,14 @@
- (() => {
-            const refs = {
+(() => {
+  var modal = document.querySelector('[data-modal9]');
+  var closeBtn = document.querySelector('[data-modal-close9]');
 
-                closeModalBtn3: document.querySelector('[data-modal-close9]'),
-                modal9: document.querySelector('[data-modal9]'),
+  if (!modal || !closeBtn) return;
 
-            };
+  // Block scroll when modal is visible on page load
+  document.body.classList.add('modal-open');
 
-            refs.closeModalBtn3.addEventListener('click', toggleModal9);
-
-
-            function toggleModal9() {
-                refs.modal9.classList.add('is-hidden9');
-            }
-
-        })();
+  closeBtn.addEventListener('click', function () {
+    modal.classList.add('is-hidden9');
+    document.body.classList.remove('modal-open');
+  });
+})();

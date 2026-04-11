@@ -822,8 +822,9 @@ body {
   height: 50px;
 }
 
-/* --- Body scroll lock when menu open --- */
-body.menu-open {
+/* --- Body scroll lock when menu or modal open --- */
+body.menu-open,
+body.modal-open {
   overflow: hidden;
   position: fixed;
   width: 100%;
