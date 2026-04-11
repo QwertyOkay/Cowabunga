@@ -801,6 +801,16 @@ body.menu-open {
   display: none !important;
 }
 
+/* Burger / Close icon toggle */
+.menu-icon-burger,
+.menu-icon-close {
+  transition: transform var(--cw-transition-fast), opacity var(--cw-transition-fast);
+}
+
+.menu-icon-close {
+  fill: currentColor;
+}
+
 /* =============================================
    PRICE PAGE MODERN STYLES
    ============================================= */
