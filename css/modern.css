@@ -787,6 +787,11 @@ body {
   }
 }
 
+/* FAQ healing answer — render \n from translations as line breaks */
+#faqText-6 {
+  white-space: pre-line;
+}
+
 /* faqSubtitle (ЗАЖИВЛЕНИЕ label) — inline with title */
 .faqSubtitle {
   font-size: inherit !important;
