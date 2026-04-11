@@ -257,6 +257,55 @@ body {
   transform: translateY(-1px) !important;
 }
 
+/* --- Hero gradient overrides --- */
+.hero {
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.78), rgba(47, 48, 58, 0.12)), url(../images/hero-bg-note-1x.webp) !important;
+}
+
+@media screen and (min-width: 768px) {
+  .hero {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.36), rgba(47, 48, 58, 0.11)), url(../images/hero-bg-note-2x.webp) !important;
+  }
+}
+
+/* --- Feature cards equal height --- */
+@media screen and (min-width: 768px) {
+  .feature__list {
+    align-items: stretch;
+  }
+
+  .feature__list li {
+    margin-bottom: 0 !important;
+  }
+
+  .feature__list li:first-child {
+    margin-bottom: 0 !important;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .feature__list {
+    flex-wrap: nowrap !important;
+    gap: 17px;
+    align-items: stretch;
+  }
+
+  .feature__list li {
+    flex: 1 1 0 !important;
+    flex-basis: 0 !important;
+    margin-right: 0 !important;
+  }
+}
+
+/* --- Service cards equal height --- */
+.post-item {
+  display: flex;
+}
+
+.item-content {
+  flex: 1;
+}
+
 /* --- Feature Section Modern --- */
 .feature.section {
   padding-top: 40px;
