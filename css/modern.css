@@ -60,28 +60,71 @@ body {
   transition-delay: 0.4s;
 }
 
-/* --- Top Consultation Bar --- */
+/* --- Top Consultation Bar (centered) --- */
 .toScroll {
   position: relative;
   z-index: 250;
+  background-color: #ffed00;
   transition: transform var(--cw-transition);
 }
 
 .toScroll .header__thumb--social {
-  padding: 8px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 7px 0;
 }
 
-/* Social icons in top bar — both pages */
+.toScroll .footer__text {
+  margin: 0 !important;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.12em;
+  text-align: center;
+  color: #111;
+}
+
+.toScroll .social__list {
+  margin: 0;
+}
+
+.toScroll .social__item {
+  width: auto;
+  height: auto;
+  margin: 0;
+}
+
 .toScroll .social__link--footer {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.08);
+  color: #111;
   transition: all var(--cw-transition-fast);
 }
 
-.toScroll .social__link--footer:hover {
-  color: var(--cw-teal) !important;
-  transform: translateY(-2px) scale(1.15);
+.toScroll .social__link--footer:hover,
+.toScroll .social__link--footer:focus-visible {
+  background: var(--cw-dark);
+  color: #ffed00 !important;
+  transform: translateY(-1px);
 }
 
-/* --- Header Modern --- */
+.toScroll .icon__social {
+  width: 16px;
+  height: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .toScroll .footer__text {
+    font-size: 12px;
+  }
+}
+
+/* --- Header Modern (centered, responsive) --- */
 .header {
   position: sticky;
   top: 0;
@@ -96,24 +139,60 @@ body {
   max-width: 100% !important;
 }
 
-.header__container {
-  background-color: transparent !important;
-}
-
-.navigation {
-  background-color: transparent !important;
-}
-
-.navigation__list {
-  background-color: transparent !important;
-}
-
 .header.scrolled {
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.18);
   background-color: rgba(18, 64, 60, 0.97) !important;
 }
 
+/* Mobile: burger | logo | Instagram — logo stays exactly in the middle */
+.header__container {
+  display: grid !important;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  min-height: 64px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  background-color: transparent !important;
+}
+
+/* Bootstrap clearfix pseudo-elements would become grid/flex items */
+.header__container::before,
+.header__container::after {
+  display: none !important;
+}
+
+.button__open-menu {
+  grid-column: 1;
+  justify-self: start;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 12px;
+  transition: background-color var(--cw-transition-fast);
+}
+
+.button__open-menu:hover,
+.button__open-menu:focus-visible {
+  background: rgba(229, 222, 194, 0.08);
+}
+
+.button__open-menu .icon__mob-menu {
+  color: var(--cw-gold);
+}
+
+.logo--header {
+  grid-column: 2;
+  justify-self: center;
+  display: flex;
+  align-items: center;
+  margin: 0 !important;
+}
+
 .logo--header img {
+  display: block;
+  width: auto;
+  height: 46px !important;
+  padding: 0 !important;
   transition: transform var(--cw-transition-fast);
 }
 
@@ -121,39 +200,171 @@ body {
   transform: scale(1.05);
 }
 
+.navigation {
+  display: none;
+  width: auto;
+  margin: 0 !important;
+  background-color: transparent !important;
+}
+
+.navigation__list {
+  align-items: center;
+  gap: 4px !important;
+  margin: 0;
+  background-color: transparent !important;
+}
+
 .navigation__link {
   position: relative;
-  padding: 28px 0;
-  font-weight: 500;
-  letter-spacing: 0.05em;
-  transition: color var(--cw-transition-fast);
-}
-
-.navigation__link::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  width: 0;
-  height: 2px;
-  background: var(--cw-gold);
+  padding: 8px 12px !important;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none !important;
   transition:
-    width var(--cw-transition),
-    left var(--cw-transition);
-  border-radius: 2px;
+    color var(--cw-transition-fast),
+    background-color var(--cw-transition-fast);
 }
 
-.navigation__link:hover::after {
-  width: 100%;
-  left: 0;
+.navigation__link::after,
+.navigation__link--current::after,
+.navigation__paintings--current::after {
+  display: none !important;
 }
 
-.navigation__link--current::after {
-  width: 100%;
-  left: 0;
-  height: 2px;
-  bottom: 0;
+.navigation__link:hover,
+.navigation__link:focus-visible {
+  color: var(--cw-gold);
+  background-color: rgba(229, 222, 194, 0.08);
+}
+
+.navigation__link--current,
+.navigation__link--current:hover {
+  color: var(--cw-gold);
+  background-color: rgba(229, 222, 194, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(229, 222, 194, 0.28);
+}
+
+/* Instagram: icon button on mobile/tablet, pill with handle on desktop */
+.contacts__list {
+  grid-column: 3;
+  justify-self: end;
+  display: flex !important;
+  margin: 0 !important;
+  padding: 0;
+}
+
+.contacts__item,
+.contacts__item:first-child {
+  margin: 0 !important;
+}
+
+.header__instagram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid rgba(229, 222, 194, 0.35);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--cw-gold) !important;
+  text-decoration: none !important;
+  transition:
+    color var(--cw-transition-fast),
+    background-color var(--cw-transition-fast),
+    border-color var(--cw-transition-fast);
+}
+
+.header__instagram:hover,
+.header__instagram:focus-visible {
   background-color: var(--cw-gold);
+  border-color: var(--cw-gold);
+  color: var(--cw-dark) !important;
+}
+
+.header__instagram-icon {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.header__instagram-text {
+  display: none;
+}
+
+/* Tablet & up: one centered row — logo · navigation · Instagram */
+@media screen and (min-width: 768px) {
+  .header__container {
+    display: flex !important;
+    justify-content: center;
+    gap: 24px;
+    min-height: 72px;
+  }
+
+  .button__open-menu {
+    display: none !important;
+  }
+
+  .navigation {
+    display: block !important;
+  }
+
+  .navigation__link {
+    white-space: nowrap;
+  }
+}
+
+/* Narrow tablets: compact nav so long labels (e.g. UK "Загоєння татуювання") fit in one row */
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .header__container {
+    gap: 14px;
+  }
+
+  .logo--header img {
+    height: 40px !important;
+  }
+
+  .navigation__list {
+    gap: 2px !important;
+  }
+
+  .navigation__link {
+    padding: 7px 9px !important;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .header__container {
+    gap: 40px;
+    min-height: 80px;
+  }
+
+  .logo--header img {
+    height: 54px !important;
+  }
+
+  .navigation__link {
+    padding: 9px 16px !important;
+    font-size: 13px;
+  }
+
+  .header__instagram {
+    padding: 0 16px 0 12px;
+  }
+
+  .header__instagram-text {
+    display: inline;
+  }
 }
 
 /* --- Hero Section Modern --- */
@@ -859,12 +1070,13 @@ body {
   box-shadow: 0 8px 30px rgba(229, 222, 194, 0.3);
 }
 
-/* --- Footer Modern --- */
+/* --- Footer Modern (centered) --- */
 .footer {
-  background: var(--cw-dark);
-  padding: 50px 0 20px;
-  border-top: none;
   position: relative;
+  padding: 56px 0 0;
+  border-top: none;
+  background: var(--cw-dark);
+  text-align: center;
 }
 
 .footer::before {
@@ -877,30 +1089,170 @@ body {
   background: linear-gradient(90deg, transparent, var(--cw-gold), transparent);
 }
 
+.footer__container {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.footer__container::before,
+.footer__container::after,
+.footer__bottom::before,
+.footer__bottom::after {
+  display: none !important;
+}
+
+.logo--footer {
+  display: inline-block;
+  text-decoration: none !important;
+}
+
 .logo--accent {
-  font-size: 26px;
-  letter-spacing: 0.06em;
+  font-size: 24px;
+  letter-spacing: 0.12em;
   color: var(--cw-gold);
 }
 
-.footer__thumb--social .social__link--footer {
-  transition: all var(--cw-transition-fast);
+.footer-address {
+  margin: 0 !important;
 }
 
-.footer__thumb--social .social__link--footer:hover {
-  transform: translateY(-3px);
-  color: var(--cw-gold);
+.footer__address {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.85) !important;
+  text-decoration: none !important;
+  transition: color var(--cw-transition-fast);
+}
+
+.footer__address:hover,
+.footer__address:focus-visible {
+  color: var(--cw-gold) !important;
+}
+
+.footer__address-icon {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  fill: var(--cw-gold);
+}
+
+.footer__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  max-width: 100%;
+  padding: 12px 26px;
+  border-radius: 999px;
+  background: var(--cw-gold);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cw-dark) !important;
+  text-decoration: none !important;
+  transition:
+    transform var(--cw-transition-fast),
+    box-shadow var(--cw-transition-fast),
+    background-color var(--cw-transition-fast);
+}
+
+.footer__cta:hover,
+.footer__cta:focus-visible {
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.footer__cta-icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+/* Bottom bar: rights · domain · developer */
+.footer__qwertyStudio {
+  margin-top: 44px;
+  padding: 18px 0 22px;
+  border-top: 1px solid rgba(229, 222, 194, 0.12);
+}
+
+.footer__bottom {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
 }
 
 .footer__rights {
-  opacity: 0.7;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0 4px;
+  margin: 0 !important;
   font-size: 12px;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+  color: rgba(229, 222, 194, 0.6);
+  opacity: 1;
 }
 
-.footer__qwertyStudio {
-  margin-top: 30px;
-  padding-top: 20px;
-  border-top: 1px solid rgba(229, 222, 194, 0.1);
+.footer__addInfo {
+  margin: 0 2px;
+  border-bottom: 1px solid rgba(229, 222, 194, 0.4);
+  font-weight: 700;
+  color: var(--cw-gold) !important;
+  text-decoration: none !important;
+  transition:
+    color var(--cw-transition-fast),
+    border-color var(--cw-transition-fast);
+}
+
+.footer__addInfo:hover,
+.footer__addInfo:focus-visible {
+  border-color: #ffffff;
+  color: #ffffff !important;
+}
+
+.footer__dot {
+  display: none;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(229, 222, 194, 0.4);
+}
+
+@media screen and (min-width: 768px) {
+  .footer__bottom {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+
+  .footer__dot {
+    display: inline-block;
+  }
+}
+
+/* Room for the fixed scroll-to-top button on phones */
+@media screen and (max-width: 767px) {
+  .footer__qwertyStudio {
+    padding-bottom: 88px;
+  }
 }
 
 /* --- Scroll Top Button Modern --- */
@@ -978,7 +1330,7 @@ body.modal-open {
 }
 
 .mob-menu-container {
-  padding: 80px 32px 32px !important;
+  padding: 124px 32px 32px !important;
   justify-content: flex-start !important;
   gap: 0;
   overflow-y: auto;
@@ -1104,7 +1456,7 @@ body.modal-open {
 /* Safe area for notch/status bar */
 @supports (padding-top: env(safe-area-inset-top)) {
   .mob-menu-container {
-    padding-top: calc(80px + env(safe-area-inset-top)) !important;
+    padding-top: calc(124px + env(safe-area-inset-top)) !important;
     padding-bottom: calc(32px + env(safe-area-inset-bottom)) !important;
   }
 }

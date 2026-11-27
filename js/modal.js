@@ -17,7 +17,7 @@
 
   let activeAlert = false;
     const title = "Cowabunga Tattoo / ТАТУ В КИЕВЕ";
-    const msg = "Победы 68/1";
+    const msg = "Святошинский район, Киев";
     const changeTitle = setInterval(() => {
       document.title = activeAlert ? title : msg;
       activeAlert = !activeAlert;

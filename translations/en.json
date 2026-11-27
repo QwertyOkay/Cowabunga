@@ -1,5 +1,5 @@
 {
-    "Consultation": "Making an appointment",
+    "Consultation": "Book a consultation",
     "Studio": "Studio",
     "headerPaintings": "Paintings",
     "tatooBtn" : "View Our Work",
@@ -58,7 +58,7 @@
     "featureSubtitleFour":"Tattoo Master Consultation",
 
     "featureTextFirst":"Because good results matter to us, we use the most modern and high-quality materials.",
-    "featureTextSecond":"Our manager will find a convenient time for your appointment. For effective tattooing, we recommend abstaining from alcohol and narcotics for 24 hours before the session.",
+    "featureTextSecond":"Send us a request on Instagram — our manager will find a convenient time for your appointment. For effective tattooing, we recommend abstaining from alcohol and narcotics for 24 hours before the session.",
     "featureTextThird":"Disposable consumables, sterile equipment.",
     "featureTextFour":"Explore the details of the consultation and price.",
     "featureTextAdd":"here.",
@@ -118,8 +118,8 @@
 "reviewButton":"Leave a review",
 "reviewButton2":"Leave a review",
 
-"footerAddress":"Beresteiskyi Ave, 68/1, Kyiv",
-"footerSocialText":"Get in Touch",
+"footerAddress":"Kyiv, Sviatoshynskyi district",
+"footerSocialText":"Send a request on Instagram",
 
 "footerDev": "This Website Developed By",
 "footerDevSecond": "Web Agency",
