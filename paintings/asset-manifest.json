@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/paintings/static/css/main.6f467887.css",
-    "main.js": "/paintings/static/js/main.d8830ade.js",
+    "main.js": "/paintings/static/js/main.c10f5473.js",
     "static/css/728.5c18ded4.chunk.css": "/paintings/static/css/728.5c18ded4.chunk.css",
     "static/js/728.ca92570e.chunk.js": "/paintings/static/js/728.ca92570e.chunk.js",
     "static/media/updown.svg": "/paintings/static/media/updown.a84b9ff560cd0347dae2.svg",
@@ -11,12 +11,12 @@
     "static/media/down.svg": "/paintings/static/media/down.11552590723c0c985946.svg",
     "static/media/up.svg": "/paintings/static/media/up.ffd90dd644f1e327d1e7.svg",
     "main.6f467887.css.map": "/paintings/static/css/main.6f467887.css.map",
-    "main.3dd2cb46.js.map": "/paintings/static/js/main.d8830ade.js.map",
+    "main.3dd2cb46.js.map": "/paintings/static/js/main.c10f5473.js.map",
     "728.5c18ded4.chunk.css.map": "/paintings/static/css/728.5c18ded4.chunk.css.map",
     "728.ca92570e.chunk.js.map": "/paintings/static/js/728.ca92570e.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.6f467887.css",
-    "static/js/main.d8830ade.js"
+    "static/js/main.c10f5473.js"
   ]
 }

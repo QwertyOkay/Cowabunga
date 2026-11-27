@@ -229,8 +229,13 @@
 }
 
 /* ---------- Hero additions ---------- */
+/* The subtitle is the page h1 (studio + city): neutralise legacy global h1 rules */
 .hero__subtitle {
+  max-width: 560px;
   margin: 14px 0 0;
+  font-family: Nunito, sans-serif;
+  text-transform: none;
+  text-wrap: balance;
   font-size: 15px;
   font-weight: 600;
   line-height: 1.5;

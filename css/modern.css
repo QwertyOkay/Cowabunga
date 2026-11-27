@@ -157,6 +157,9 @@ body {
 }
 
 .lang-switch__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-width: 34px;
   height: 24px;
   padding: 0 8px;
@@ -175,11 +178,19 @@ body {
     color var(--cw-transition-fast);
 }
 
+/* links: keep Bootstrap's a:hover / a:focus colour and underline away */
+.lang-switch__btn,
+.lang-switch__btn:hover,
+.lang-switch__btn:focus {
+  color: #111;
+  text-decoration: none !important;
+}
+
 .lang-switch__btn:hover {
   background: rgba(0, 0, 0, 0.1);
 }
 
-.lang-switch__btn[aria-pressed="true"] {
+.lang-switch__btn[aria-current="true"] {
   background: var(--cw-dark);
   color: #ffed00;
 }
@@ -217,14 +228,16 @@ body {
   background: rgba(18, 64, 60, 0.08);
 }
 
-.lang-switch--menu .lang-switch__btn {
+.lang-switch--menu .lang-switch__btn,
+.lang-switch--menu .lang-switch__btn:hover,
+.lang-switch--menu .lang-switch__btn:focus {
   min-width: 52px;
   height: 36px;
   font-size: 13px;
   color: var(--cw-dark);
 }
 
-.lang-switch--menu .lang-switch__btn[aria-pressed="true"] {
+.lang-switch--menu .lang-switch__btn[aria-current="true"] {
   background: var(--cw-dark);
   color: var(--cw-gold);
 }
@@ -1691,6 +1704,23 @@ body.modal-open {
 
 .priceCrypto img:hover {
   transform: scale(1.15);
+}
+
+/* Price card titles are h2 now (one h1 per page): keep the old h1 centring */
+h2.priceH1 {
+  text-align: center;
+}
+
+/* main.css styles every ".social h2"; the card titles keep their own colour and spacing */
+.social h2.priceH1 {
+  color: rgba(255, 255, 255, 0.7);
+  letter-spacing: 0.06em;
+}
+
+.price-subtitle {
+  margin-top: 10px;
+  line-height: 1.1;
+  text-align: center;
 }
 
 /* --- Pricing Cards Modern --- */

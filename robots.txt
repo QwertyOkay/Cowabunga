@@ -1,4 +1,6 @@
 User-agent: *
-Disallow: 
-Disallow: /cgi-bin/
-Sitemap: https://cowabunga-tattoo.com/
+Allow: /
+Disallow: /templates/
+Disallow: /tools/
+
+Sitemap: https://cowabunga-tattoo.com/sitemap.xml

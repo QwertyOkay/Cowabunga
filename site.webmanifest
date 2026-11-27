@@ -1,6 +1,6 @@
 {
-    "name": "",
-    "short_name": "",
+    "name": "Cowabunga Tattoo",
+    "short_name": "Cowabunga",
     "icons": [
         {
             "src": "/android-chrome-192x192.png",
@@ -13,7 +13,8 @@
             "type": "image/png"
         }
     ],
-    "theme_color": "#ffffff",
-    "background_color": "#ffffff",
-    "display": "standalone"
+    "theme_color": "#12403c",
+    "background_color": "#fafaf4",
+    "display": "standalone",
+    "start_url": "/"
 }

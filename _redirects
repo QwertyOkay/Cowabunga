@@ -1,0 +1,10 @@
+# Netlify redirect rules. The site is hosted on Netlify, which ignores Apache's .htaccess.
+
+# The paintings gallery is a single-page app: every /paintings/... address
+# (e.g. /paintings/product/3) loads its shell, which then shows the right painting.
+# Real files under /paintings/ (JS, CSS, images) are served as usual.
+/paintings/*    /paintings/index.html    200
+
+# Build sources are not pages
+/templates/*    /404.html    404!
+/tools/*        /404.html    404!
