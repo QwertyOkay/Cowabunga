@@ -124,6 +124,111 @@ body {
   }
 }
 
+/* Consultation text is a link to Instagram */
+.toScroll a.footer__text,
+.toScroll a.footer__text:hover,
+.toScroll a.footer__text:focus {
+  color: #111;
+  text-decoration: none;
+}
+
+/* Top bar row: consultation CTA + language switcher */
+.toScroll .topbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.toScroll .topbar::before,
+.toScroll .topbar::after {
+  display: none !important;
+}
+
+/* --- Language switcher (top bar + mobile menu) --- */
+.lang-switch {
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.lang-switch__btn {
+  min-width: 34px;
+  height: 24px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font-family: Nunito, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  color: #111;
+  cursor: pointer;
+  transition:
+    background-color var(--cw-transition-fast),
+    color var(--cw-transition-fast);
+}
+
+.lang-switch__btn:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.lang-switch__btn[aria-pressed="true"] {
+  background: var(--cw-dark);
+  color: #ffed00;
+}
+
+/* Phones: the header already shows Instagram, so the bar holds CTA + switcher */
+@media screen and (max-width: 767px) {
+  .toScroll .topbar {
+    justify-content: space-between;
+  }
+
+  .toScroll .topbar .header__thumb--social {
+    justify-content: flex-start;
+  }
+
+  .toScroll .topbar .social__list {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .toScroll .topbar .lang-switch {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+  }
+}
+
+/* Switcher inside the mobile menu */
+.lang-switch--menu {
+  display: flex;
+  width: max-content;
+  margin: 0 auto 20px;
+  padding: 3px;
+  background: rgba(18, 64, 60, 0.08);
+}
+
+.lang-switch--menu .lang-switch__btn {
+  min-width: 52px;
+  height: 36px;
+  font-size: 13px;
+  color: var(--cw-dark);
+}
+
+.lang-switch--menu .lang-switch__btn[aria-pressed="true"] {
+  background: var(--cw-dark);
+  color: var(--cw-gold);
+}
+
 /* --- Header Modern (centered, responsive) --- */
 .header {
   position: sticky;

@@ -232,18 +232,25 @@ document.addEventListener('DOMContentLoaded', function() {
       });
   }
 
-  // Определение языка браузера и загрузка соответствующего перевода
-  const userLanguage = navigator.language.split('-')[0]; // Учтем только основной язык
-  loadTranslation(userLanguage); // Загрузим перевод для языка браузера
+  // Google Maps на языке сайта
+  function updateMap(mapLanguage) {
+    const mapFrame = document.getElementById('googleMap');
+    if (mapFrame) {
+      mapFrame.src = `https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7000!2d30.4118!3d50.4588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1s${mapLanguage}!2sua!4v1764230400000!5m2!1s${mapLanguage}!2sua`;
+    }
+    const mapLink = document.querySelector('.footer__address');
+    if (mapLink) {
+      mapLink.href = `https://www.google.com/maps/@50.4588,30.4118,15z?hl=${mapLanguage}`;
+    }
+  }
 
-  // Google Maps на языке сайта (ru — язык страницы по умолчанию)
-  const mapLanguage = ['ru', 'uk', 'en'].includes(userLanguage) ? userLanguage : 'ru';
-  const mapFrame = document.getElementById('googleMap');
-  if (mapFrame) {
-    mapFrame.src = `https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7000!2d30.4118!3d50.4588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1s${mapLanguage}!2sua!4v1764230400000!5m2!1s${mapLanguage}!2sua`;
+  // Язык: выбор посетителя (переключатель UA / RU / EN, общий с главной) или язык браузера — см. js/lang.js
+  function applyLanguage(lang) {
+    document.documentElement.lang = lang;
+    loadTranslation(lang);
+    updateMap(lang);
   }
-  const mapLink = document.querySelector('.footer__address');
-  if (mapLink) {
-    mapLink.href = `https://www.google.com/maps/@50.4588,30.4118,15z?hl=${mapLanguage}`;
-  }
+
+  applyLanguage(window.CWLang.get());
+  window.CWLang.onChange(applyLanguage);
 });

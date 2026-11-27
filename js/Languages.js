@@ -1,199 +1,82 @@
-document.addEventListener('DOMContentLoaded', function() {
-  const welcomeElement = document.getElementById('Consultation');
-  const aboutElement = document.getElementById('Studio');
-  const servicesElement = document.getElementById('Price');
-  const contactsElement = document.getElementById('Contacts');
-  const healingElement = document.getElementById('Healing');
-  const aboutTitle = document.getElementById('aboutTitle');
-  const headerPaintings = document.getElementById('headerPaintings');
-  const tatooBtn = document.getElementById('tatooBtn');
-  const paintingsBtn = document.getElementById('paintingsBtn');
-  
+/* Cowabunga — home page translations.
+   Texts live in translations/{lang}.json. An element opts in with:
+     data-i18n="key"        → textContent (use class "i18n-pre" to keep \n line breaks)
+     data-i18n-aria="key"   → aria-label
+     data-i18n-alt="key"    → alt
+     data-i18n-title="key"  → title
+   A key missing from the JSON leaves the element's current text untouched.
+   Requires js/lang.js (window.CWLang). */
+(function () {
+  'use strict';
 
-  const aboutListTitleFirst = document.getElementById('aboutList-1');
-  const aboutListTitleSecond = document.getElementById('aboutList-2');
-  const aboutListTitleThird = document.getElementById('aboutList-3');
-  const aboutListTitleFour = document.getElementById('aboutList-4');
-  const aboutListTitleFive = document.getElementById('aboutList-5');
+  var ATTRIBUTES = [
+    ['data-i18n-aria', 'aria-label'],
+    ['data-i18n-alt', 'alt'],
+    ['data-i18n-title', 'title']
+  ];
+  var cache = {};
 
-  const featureSubtitleFirst = document.getElementById('featureSubtitle-1');
-  const featureSubtitleSecond = document.getElementById('featureSubtitle-2');
-  const featureSubtitleThird = document.getElementById('featureSubtitle-3');
-  const featureSubtitleFour = document.getElementById('featureSubtitle-4');
+  function each(selector, fn) {
+    var nodes = document.querySelectorAll(selector);
+    for (var i = 0; i < nodes.length; i++) fn(nodes[i]);
+  }
 
-  const featureTextFirst = document.getElementById('featureText-1');
-  const featureTextSecond = document.getElementById('featureText-2');
-  const featureTextThird = document.getElementById('featureText-3');
-  const featureTextFour = document.getElementById('featureText-4');
-  const featureTextAdd = document.getElementById('featureText-5');
+  function updateMap(lang) {
+    var frame = document.getElementById('googleMap');
+    if (frame) {
+      var src = 'https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7000!2d30.4118!3d50.4588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1s' +
+        lang + '!2sua!4v1764230400000!5m2!1s' + lang + '!2sua';
+      if (frame.getAttribute('src') !== src) frame.setAttribute('src', src);
+    }
+    each('[data-map-link], .footer__address', function (link) {
+      link.href = 'https://www.google.com/maps/@50.4588,30.4118,15z?hl=' + lang;
+    });
+  }
 
-  const servicesTitle = document.getElementById('servicesTitle');
+  function apply(dict, lang) {
+    document.documentElement.lang = lang;
 
-  const servicesSubtitleFirst = document.getElementById('servicesSubtitle-1');
-  const servicesSubtitleSecond = document.getElementById('servicesSubtitle-2');
-  const servicesSubtitleThird = document.getElementById('servicesSubtitle-3');
-  const servicesSubtitleFour = document.getElementById('servicesSubtitle-4');
-  const servicesSubtitleFive = document.getElementById('servicesSubtitle-5');
-  const servicesSubtitleSix = document.getElementById('servicesSubtitle-6');
+    each('[data-i18n]', function (el) {
+      var value = dict[el.getAttribute('data-i18n')];
+      if (typeof value === 'string') el.textContent = value;
+    });
 
-  const servicesSubtitleTextFirst = document.getElementById('servicesSubtitleText-1');
-  const servicesSubtitleTextSecond = document.getElementById('servicesSubtitleText-2');
-  const servicesSubtitleTextThird = document.getElementById('servicesSubtitleText-3');
-  const servicesSubtitleTextFour = document.getElementById('servicesSubtitleText-4');
-  const servicesSubtitleTextFive = document.getElementById('servicesSubtitleText-5');
-  const servicesSubtitleTextSix = document.getElementById('servicesSubtitleText-6');
+    ATTRIBUTES.forEach(function (pair) {
+      each('[' + pair[0] + ']', function (el) {
+        var value = dict[el.getAttribute(pair[0])];
+        if (typeof value === 'string') el.setAttribute(pair[1], value);
+      });
+    });
 
-  const servicesMoreButtonFirst = document.getElementById('more-1');
-  const servicesMoreButtonSecond = document.getElementById('more-2');
-  const servicesMoreButtonThird = document.getElementById('more-3');
-  const servicesMoreButtonFour = document.getElementById('more-4');
-  const servicesMoreButtonFive = document.getElementById('more-5');
-  const servicesMoreButtonSix = document.getElementById('more-6');
+    if (typeof dict.homeTitle === 'string') document.title = dict.homeTitle;
+    var desc = document.getElementById('metaDesc');
+    if (desc && dict.metaDesc) desc.setAttribute('content', dict.metaDesc);
+    var keys = document.getElementById('metaKey');
+    if (keys && dict.metaKey) keys.setAttribute('content', dict.metaKey);
 
-  const faqTitle = document.getElementById('faqTitle');
+    updateMap(lang);
+  }
 
-  const faqSubtitle = document.getElementById('faqSubtitle-1');
-  const faqSubtitleSecond = document.getElementById('faqSubtitle-2');
-  const faqSubtitleThird = document.getElementById('faqSubtitle-3');
-  const faqSubtitleFour = document.getElementById('faqSubtitle-4');
-  const faqSubtitleFive = document.getElementById('faqSubtitle-5');
-  const faqSubtitleSix = document.getElementById('faqSubtitle-6');
-  const faqSubtitleSeven = document.getElementById('faqSubtitle-7');
-
-  const faqText = document.getElementById('faqText-1');
-  const faqTextSecond = document.getElementById('faqText-2');
-  const faqTextThird = document.getElementById('faqText-3');
-  const faqTextFour = document.getElementById('faqText-4');
-  const faqTextFive = document.getElementById('faqText-5');
-  const faqTextSix = document.getElementById('faqText-6');
-
-  const reviewTitle = document.getElementById('reviewTitle');
-  const reviewButton = document.getElementById('reviewButton');
-
-  const footerAddress = document.getElementById('footerAddress');
-  const footerSocialText = document.getElementById('footerSocialText');
-
-  const footerDev = document.getElementById('footerDev-1');
-  const footerDevSecond = document.getElementById('footerDev-2');
-  const footerRights = document.getElementById('footerRights');
-
-  const mobMenu = document.getElementById('mobMenu-1');
-  const mobMenuSecond = document.getElementById('mobMenu-2');
-  const mobMenuThird = document.getElementById('mobMenu-3');
-  const mobMenuFour = document.getElementById('mobMenu-4');
-  const mobMenuFive = document.getElementById('mobMenu-5');
-  const mobMenuSix = document.getElementById('mobMenu-6');
-  const mobMenuSeven = document.getElementById('mobMenu-7');
-
-
-  // Функция загрузки переводов
-  function loadTranslation(userLanguage) {
-    fetch(`translations/${userLanguage}.json?nocache=${Math.random()}`)
-      .then(response => response.json())
-      .then(data => {
-        welcomeElement.textContent = data.Consultation;
-        aboutElement.textContent = data.Studio;
-        servicesElement.textContent = data.Price;
-        contactsElement.textContent = data.Contacts;
-        healingElement.textContent = data.Healing;
-        aboutTitle.textContent = data.aboutTitle;
-        headerPaintings.textContent = data.headerPaintings;
-        tatooBtn.textContent = data.tatooBtn;
-        paintingsBtn.textContent = data.paintingsBtn; 
-
-        aboutListTitleFirst.textContent = data.aboutListTitleFirst;
-        aboutListTitleSecond.textContent = data.aboutListTitleSecond;
-        aboutListTitleThird.textContent = data.aboutListTitleThird;
-        aboutListTitleFour.textContent = data.aboutListTitleFour;
-        aboutListTitleFive.textContent = data.aboutListTitleFive;
-
-        featureSubtitleFirst.textContent = data.featureSubtitleFirst;
-        featureSubtitleSecond.textContent = data.featureSubtitleSecond;
-        featureSubtitleThird.textContent = data.featureSubtitleThird;
-        featureSubtitleFour.textContent = data.featureSubtitleFour;
-
-        featureTextFirst.textContent = data.featureTextFirst;
-        featureTextSecond.textContent = data.featureTextSecond;
-        featureTextThird.textContent = data.featureTextThird;
-        featureTextFour.textContent = data.featureTextFour;
-        featureTextAdd.textContent = data.featureTextAdd;
-
-        servicesTitle.textContent = data.servicesTitle;
-
-        servicesSubtitleFirst.textContent = data.servicesSubtitleFirst;
-        servicesSubtitleSecond.textContent = data.servicesSubtitleSecond;
-        servicesSubtitleThird.textContent = data.servicesSubtitleThird;
-        servicesSubtitleFour.textContent = data.servicesSubtitleFour;
-        servicesSubtitleFive.textContent = data.servicesSubtitleFive;
-        servicesSubtitleSix.textContent = data.servicesSubtitleSix;
-
-        servicesSubtitleTextFirst.textContent = data.servicesSubtitleTextFirst;
-        servicesSubtitleTextSecond.textContent = data.servicesSubtitleTextSecond;
-        servicesSubtitleTextThird.textContent = data.servicesSubtitleTextThird;
-        servicesSubtitleTextFour.textContent = data.servicesSubtitleTextFour;
-        servicesSubtitleTextFive.textContent = data.servicesSubtitleTextFive;
-        servicesSubtitleTextSix.textContent = data.servicesSubtitleTextSix;
-
-        servicesMoreButtonFirst.textContent = data.servicesMoreButtonFirst;
-        servicesMoreButtonSecond.textContent = data.servicesMoreButtonSecond;
-        servicesMoreButtonThird.textContent = data.servicesMoreButtonThird;
-        servicesMoreButtonFour.textContent = data.servicesMoreButtonFour;
-        servicesMoreButtonFive.textContent = data.servicesMoreButtonFive;
-        servicesMoreButtonSix.textContent = data.servicesMoreButtonSix;
-
-        faqTitle.textContent = data.faqTitle;
-
-        faqSubtitle.textContent = data.faqSubtitle;
-        faqSubtitleSecond.textContent = data.faqSubtitleSecond;
-        faqSubtitleThird.textContent = data.faqSubtitleThird;
-        faqSubtitleFour.textContent = data.faqSubtitleFour;
-        faqSubtitleFive.textContent = data.faqSubtitleFive;
-        faqSubtitleSix.textContent = data.faqSubtitleSix;
-        faqSubtitleSeven.textContent = data.faqSubtitleSeven;
-
-        faqText.textContent = data.faqText;
-        faqTextSecond.textContent = data.faqTextSecond;
-        faqTextThird.textContent = data.faqTextThird;
-        faqTextFour.textContent = data.faqTextFour;
-        faqTextFive.textContent = data.faqTextFive;
-        faqTextSix.textContent = data.faqTextSix;
-
-        reviewTitle.textContent = data.reviewTitle;
-        reviewButton.textContent = data.reviewButton;
-
-        footerAddress.textContent = data.footerAddress;
-        footerSocialText.textContent = data.footerSocialText;
-
-        footerDev.textContent = data.footerDev;
-        footerDevSecond.textContent = data.footerDevSecond;
-        footerRights.textContent = data.footerRights;
-
-        mobMenu.textContent = data.mobMenu;
-        mobMenuSecond.textContent = data.mobMenuSecond;
-        mobMenuThird.textContent = data.mobMenuThird;
-        mobMenuFour.textContent = data.mobMenuFour;
-        mobMenuFive.textContent = data.mobMenuFive;
-        mobMenuSix.textContent = data.mobMenuSix;
-        mobMenuSeven.textContent = data.mobMenuSeven;
-
+  function load(lang) {
+    if (cache[lang]) {
+      apply(cache[lang], lang);
+      return;
+    }
+    fetch('translations/' + lang + '.json?nocache=' + Math.random())
+      .then(function (response) {
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        return response.json();
       })
-      .catch(error => {
+      .then(function (data) {
+        cache[lang] = data;
+        // The visitor may have switched again while this file was loading
+        if (window.CWLang.get() === lang) apply(data, lang);
+      })
+      .catch(function (error) {
         console.error('Ошибка при загрузке перевода:', error);
       });
   }
 
-  // Определение языка браузера и загрузка соответствующего перевода
-  const userLanguage = navigator.language.split('-')[0]; // Учтем только основной язык
-  loadTranslation(userLanguage); // Загрузим перевод для языка браузера
-
-  // Google Maps на языке сайта (ru — язык страницы по умолчанию)
-  const mapLanguage = ['ru', 'uk', 'en'].includes(userLanguage) ? userLanguage : 'ru';
-  const mapFrame = document.getElementById('googleMap');
-  if (mapFrame) {
-    mapFrame.src = `https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7000!2d30.4118!3d50.4588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1s${mapLanguage}!2sua!4v1764230400000!5m2!1s${mapLanguage}!2sua`;
-  }
-  const mapLink = document.querySelector('.footer__address');
-  if (mapLink) {
-    mapLink.href = `https://www.google.com/maps/@50.4588,30.4118,15z?hl=${mapLanguage}`;
-  }
-});
+  load(window.CWLang.get());
+  window.CWLang.onChange(load);
+})();

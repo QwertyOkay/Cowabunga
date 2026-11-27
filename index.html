@@ -6,32 +6,58 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <title>Cowabunga TATTOO — тату-студия и картины маслом в Киеве</title>
   <meta name="description" id="metaDesc"
     content="Добро пожаловать в Cowabunga TATTOO - ведущую тату-студию в Киеве, специализирующуюся на реализме. Наши опытные мастера создают уникальные и выразительные татуировки, которые оживают на коже.">
   <meta name="keywords" id="metaKey"
     content="Тату, Тату-студия, Киев, Реализм, Татуировка, Искусство, Мастер татуировок">
-
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#12403c">
+  <link rel="canonical" href="https://cowabunga-tattoo.com/">
 
-  <title>Cowabunga TATTOO</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cowabunga Tattoo">
+  <meta property="og:title" content="Cowabunga TATTOO — тату-студия и картины маслом в Киеве">
+  <meta property="og:description"
+    content="Авторские татуировки, эскизы и картины маслом от тату-художников. Киев, Святошинский район.">
+  <meta property="og:url" content="https://cowabunga-tattoo.com/">
+  <meta property="og:image" content="https://cowabunga-tattoo.com/images/paint/studio-painting-poster.jpg">
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200&display=swap"
     rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/1.1.0/modern-normalize.min.css">
-  <link rel="stylesheet" href="./sass/utils/_normalize.scss">
   <link rel="stylesheet" href="./css/main.min.css">
   <link rel="stylesheet" href="./css/modern.css">
+  <!-- Bootstrap 3 base styles: header/footer layout still relies on them -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
-  <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+  <link rel="stylesheet" href="./css/home.css">
 
-  <link rel="icon" type="image/png" sizes="32x32" href="/Favicon.ico">
-  <link rel="icon" type="image/png" sizes="16x16" href="/Favicon.ico">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TattooParlor",
+    "name": "Cowabunga Tattoo",
+    "url": "https://cowabunga-tattoo.com/",
+    "image": "https://cowabunga-tattoo.com/images/paint/studio-painting-poster.jpg",
+    "logo": "https://cowabunga-tattoo.com/images/Logo_web.png",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kyiv",
+      "addressCountry": "UA"
+    },
+    "sameAs": ["https://www.instagram.com/cowabunga_tattoo/"]
+  }
+  </script>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9949RVKBNY"></script>
@@ -42,52 +68,57 @@
 
     gtag('config', 'G-9949RVKBNY');
   </script>
-
 </head>
 
 <body>
-  <div style="background-color: #ffed00;" class="toScroll">
-    <div class="container">
+  <div class="toScroll" id="top">
+    <div class="container topbar">
       <div class="footer__thumb--social header__thumb--social">
-        <p class="footer__text" style="margin-bottom: 0px;" id="Consultation">Записаться на консультацию</p>
+        <a class="footer__text" href="https://www.instagram.com/cowabunga_tattoo/" target="_blank" rel="noopener"
+          id="Consultation" data-i18n="Consultation">Записаться на консультацию</a>
         <ul class="lists social__list">
           <li class="social__item">
-            <a href="https://www.instagram.com/cowabunga_tattoo/" target="_blank"
-              class="social__link social__link--footer addHover">
-              <svg class="icon__social">
+            <a href="https://www.instagram.com/cowabunga_tattoo/" target="_blank" rel="noopener"
+              class="social__link social__link--footer addHover" aria-label="Instagram">
+              <svg class="icon__social" aria-hidden="true">
                 <use href="./images/icons.svg#icon-instagram"></use>
               </svg>
             </a>
           </li>
         </ul>
       </div>
+      <div class="lang-switch" role="group" aria-label="Язык сайта" data-i18n-aria="langLabel">
+        <button type="button" class="lang-switch__btn" data-lang="uk" lang="uk" aria-pressed="false">UA</button>
+        <button type="button" class="lang-switch__btn" data-lang="ru" lang="ru" aria-pressed="false">RU</button>
+        <button type="button" class="lang-switch__btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
     </div>
   </div>
 
   <header class="header">
     <div class="header__container container">
-      <button type="button" class="button__open-menu" data-menu-open>
-        <svg class="icon icon__mob-menu menu-icon-burger" viewBox="0 0 40 40" width="40" height="40">
+      <button type="button" class="button__open-menu" data-menu-open aria-label="Меню" data-i18n-aria="menuToggle">
+        <svg class="icon icon__mob-menu menu-icon-burger" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
           <path d="M8 15.5h24v-3H8zm0 12.5h24v-3H8z" />
         </svg>
         <svg class="icon icon__mob-menu menu-icon-close" viewBox="0 0 40 40" width="40" height="40"
-          style="display:none">
+          style="display:none" aria-hidden="true">
           <path
             d="M12.929 10.1l-2.829 2.829L17.172 20l-7.072 7.071 2.829 2.829L20 22.828l7.071 7.072 2.829-2.829L22.828 20l7.072-7.071-2.829-2.829L20 17.172z" />
         </svg>
       </button>
       <a class="logo logo--header" href="/" lang="en">
-        <img src="images/Logo.webp" alt="HeaderLogo" class="logo--header_img"></a>
+        <img src="images/Logo.webp" alt="Cowabunga Tattoo" class="logo--header_img"></a>
 
       <nav class="navigation">
-
         <ul class="navigation__list">
-          <li><a class="navigation__link navigation__link--current" href="/" id="Studio">Студия</a></li>
-          <li><a class="navigation__link navigation__paintings--current" href="/paintings/"
-              id="headerPaintings">Картины</a></li>
-          <li><a class="navigation__link" href="/price" id="Price">Цены</a></li>
-          <li><a class="navigation__link" href="#footerSection" id="Contacts">Контакты</a></li>
-          <li><a class="navigation__link" href="#FAQ" id="Healing">Заживление</a></li>
+          <li><a class="navigation__link navigation__link--current" href="/" id="Studio" data-i18n="Studio">Студия</a></li>
+          <li><a class="navigation__link navigation__paintings--current" href="/paintings/" id="headerPaintings"
+              data-i18n="headerPaintings">Картины</a></li>
+          <li><a class="navigation__link" href="/price" id="Price" data-i18n="Price">Цены</a></li>
+          <li><a class="navigation__link" href="#contacts" id="Contacts" data-i18n="Contacts">Контакты</a></li>
+          <li><a class="navigation__link" href="#FAQ" id="Healing" data-i18n="Healing"
+              data-open-faq="accordion-button-6">Заживление</a></li>
         </ul>
       </nav>
 
@@ -107,847 +138,492 @@
 
   <main>
 
+    <!-- ============ HERO ============ -->
     <section class="section hero">
       <div class="container hero__block">
         <h1 class="hero__title">TATTOO STUDIO<br>COWABUNGA</h1>
+        <p class="hero__subtitle" data-i18n="heroSubtitle">Авторские татуировки и картины маслом в Киеве</p>
         <div class="hero__btnWrapper">
-          <a href="#gallery" id="tatooBtn" class="hero__btn hero__btn--primary">Посмотреть наши работы</a>
-          <a href="./paintings/index.html" id="paintingsBtn" class="hero__btn hero__btn--outline">Посмотреть
-            картины</a>
+          <a href="#gallery" id="tatooBtn" data-i18n="tatooBtn" class="hero__btn hero__btn--primary">Посмотреть наши работы</a>
+          <a href="#paintings" id="paintingsBtn" data-i18n="paintingsBtn"
+            class="hero__btn hero__btn--outline hero__btn--down">Посмотреть картины</a>
         </div>
       </div>
     </section>
 
-    <!-- <section class="promo-section">
-      <div class="promo-container">
-        <h1>Мрієш про перше татуювання?</h1>
-        <p class="intro">Мрієш про перше татуювання, але все ще вагаєшся? Тепер у тебе є особлива можливість!</p>
-        <div class="highlight">
-          <p><span>🔥 Вперше за всю історію</span> “Cowabunga tattoo” ми запускаємо акцію:<br>тільки до <strong>31
-              березня
-              2025</strong> отримай <strong>-15% знижки</strong> на свою першу тату!</p>
+    <!-- ============ OUR WORK (portfolio) ============ -->
+    <section class="hp-section hp-works" id="gallery" aria-labelledby="worksTitle">
+      <div class="hp-wrap">
+        <div class="hp-head">
+          <div>
+            <p class="hp-eyebrow" data-i18n="worksEyebrow">Портфолио</p>
+            <h2 class="hp-title" id="worksTitle" data-i18n="worksTitle">Наши работы</h2>
+          </div>
+          <p class="hp-lead" data-i18n="worksLead">Каждая татуировка начинается с индивидуального эскиза. Нажмите на фото, чтобы рассмотреть детали.</p>
         </div>
-        <div class="steps">
-          <h2>Як скористатися?</h2>
-          <ul class="promo-ul2">
-            <li><span>✅</span> Обирай дизайн та бронюй сеанс</li>
-            <li><span>✅</span> Назви унікальний промокод із Google-карт або нашого сайту</li>
-            <li><span>✅</span> Лови знижку та здійснюй мрію!</li>
-          </ul>
-        </div>
-        <p class="note">Раніше ми не проводили жодних акцій, тож це твій шанс зробити перший крок у світ татуювань із
-          максимальною вигодою! <span>⏳</span></p>
-        <div class="tips">
-          <h2>Щоб процес пройшов гармонійно, ось кілька порад:</h2>
-          <ul class="promo-ul">
-            <li class="promo-li"><span>✔</span> Добре виспіться перед процедурою</li>
-            <li class="promo-li"><span>✔</span> Не вживайте алкоголь за добу до сеансу</li>
-            <li class="promo-li"><span>✔</span> Одягніть зручний одяг, який не буде тиснути на місце тату</li>
-          </ul>
-        </div>
-        <p class="promo-code">📌&MediumSpace; Щоб скористатися знижкою, просто вкажіть у повідомленні нашому майстру
-          промокод
-          <strong>“MYFIRSTINK”</strong>
-          при записі.
-        </p>
-        <p class="hurry">Поспішай, пропозиція діє обмежений час! <span>🚀</span></p>
-      </div>
-    </section> -->
 
-    <section class="section section--no-padding-top" style="display: none;">
-      <h2 class="heading__about" id="aboutTitle">О нас</h2>
-      <div class="container about__container">
-        <img class="about__img" loading="lazy" srcset="./images/about-img-3.jpg 1x, ./images/about-img-3.jpg 2x"
-          src="./images/about-img-3.jpg" alt="Cowabunga Tattoo" width="400" height="300">
-        <ul class="about__list about__desc">
-
-          <li class="about__item about__list-flex">
-            <img class="hero__icon" src="/images/socials/List.png" alt="List1">
-            <p id="aboutList-1" class="about__item-textList">Осознанный подход</p>
-          </li>
-
-          <li class="about__item about__list-flex">
-            <img class="hero__icon" src="/images/socials/List.png" alt="List2">
-            <p id="aboutList-2" class="about__item-textList">Творим с любовью</p>
-          </li>
-
-          <li class="about__item about__list-flex">
-            <img class="hero__icon" src="/images/socials/List.png" alt="List3">
-            <p id="aboutList-3" class="about__item-textList">Создаем уникальные эскизы</p>
-          </li>
-
-          <li class="about__item about__list-flex">
-            <img class="hero__icon" src="/images/socials/List.png" alt="List4">
-            <p id="aboutList-4" class="about__item-textList">Картины на заказ</p>
-          </li>
-
-          <li class="about__item about__list-flex">
-            <img class="hero__icon" src="/images/socials/List.png" alt="List5">
-            <p id="aboutList-5" class="about__item-textList">9 лет опыта работы в тату индустрии</p>
-          </li>
+        <ul class="works-grid" data-works>
+          <li class="works-item"><a class="works-link" href="images/inst/37.webp"><img src="images/inst/37.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/1.webp"><img src="images/inst/1.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/2.webp"><img src="images/inst/2.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/10.webp"><img src="images/inst/10.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/4.webp"><img src="images/inst/4.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/11.webp"><img src="images/inst/11.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/6.webp"><img src="images/inst/6.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/12.webp"><img src="images/inst/12.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/3.webp"><img src="images/inst/3.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/21.webp"><img src="images/inst/21.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/26.webp"><img src="images/inst/26.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/5.webp"><img src="images/inst/5.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/8.webp"><img src="images/inst/8.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/25.webp"><img src="images/inst/25.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/38.webp"><img src="images/inst/38.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/13.webp"><img src="images/inst/13.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/14.webp"><img src="images/inst/14.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/15.webp"><img src="images/inst/15.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/22.webp"><img src="images/inst/22.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/17.webp"><img src="images/inst/17.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/19.webp"><img src="images/inst/19.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/20.webp"><img src="images/inst/20.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/23.webp"><img src="images/inst/23.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/29.webp"><img src="images/inst/29.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/18.webp"><img src="images/inst/18.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/36.webp"><img src="images/inst/36.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/16.webp"><img src="images/inst/16.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/34.webp"><img src="images/inst/34.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/9.webp"><img src="images/inst/9.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/35.webp"><img src="images/inst/35.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/30.webp"><img src="images/inst/30.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/27.webp"><img src="images/inst/27.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/28.webp"><img src="images/inst/28.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/31.webp"><img src="images/inst/31.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/33.webp"><img src="images/inst/33.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
+          <li class="works-item"><a class="works-link" href="images/inst/7.webp"><img src="images/inst/7.webp" alt="Татуировка студии Cowabunga Tattoo" data-i18n-alt="worksAlt" loading="lazy" decoding="async"></a></li>
         </ul>
+
+        <div class="works-actions">
+          <button type="button" class="hp-btn hp-btn--dark" data-works-more>
+            <span data-i18n="worksMore">Показать ещё</span>
+            <span class="works-count" data-works-count></span>
+          </button>
+          <a class="hp-btn hp-btn--ghost" href="https://www.instagram.com/cowabunga_tattoo/" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="./images/icons.svg#icon-instagram"></use></svg>
+            <span data-i18n="worksInstagram">Больше работ в Instagram</span>
+          </a>
+        </div>
       </div>
     </section>
 
-    <section class="feature section reveal">
-      <div class="container">
-        <div class="feature__wrapper">
-          <ul class="feature__list">
+    <!-- ============ PAINTINGS ============ -->
+    <section class="hp-section hp-paintings" id="paintings" aria-labelledby="paintingsTitle">
+      <div class="hp-wrap">
+        <div class="paint-intro">
+          <div>
+            <p class="hp-eyebrow" data-i18n="paintingsEyebrow">Авторская живопись</p>
+            <h2 class="hp-title" id="paintingsTitle" data-i18n="paintingsTitle">Картины маслом</h2>
+            <p class="hp-lead" data-i18n="paintingsLead">Наши тату-художники пишут картины маслом на холсте: насыщенный цвет, живые мазки и глубина, которой нет у печати. Выберите готовую работу из коллекции или закажите картину по своей идее — это подарок, который останется на века.</p>
+          </div>
+          <ul class="paint-facts">
             <li>
-              <div class="feature__iconbox">
-                <svg class="feature__icon" aria-label="tattoo machine" width="70px" height="70px">
-                  <use href="./images/features.svg#icon-1"></use>
-                </svg>
-              </div>
-
-              <h3 class="feature__subtitle" id="featureSubtitle-1">Качественные материалы<br>
-                и оборудованиe</h3>
-              <p class="text__feature" id="featureText-1">Так, как для нас важен хороший результат - мы используем самые
-                современные и
-                качественные материалы.</p>
+              <span class="paint-facts__value" data-i18n="paintingsFact1Value">от 250 $</span>
+              <span class="paint-facts__label" data-i18n="paintingsFact1Label">картина на заказ</span>
             </li>
-
             <li>
-              <div class="feature__iconbox">
-                <svg class="feature__icon" aria-label="часы" width="70px" height="70px">
-                  <use href="./images/features.svg#icon-2"></use>
-                </svg>
-              </div>
-              <h3 class="feature__subtitle" id="featureSubtitle-2">Предварительная запись на ближайшее время</h3>
-              <p class="text__feature" id="featureText-2">Оставьте заявку в Instagram — менеджер подберет для вас
-                удобное время для записи. <br> Для
-                эффективной работы с тату, рекомендуем воздержаться от употебления алкогольных и наркотических веществ
-                за
-                24 часа до сеанса. </p>
+              <span class="paint-facts__value" data-i18n="paintingsFact2Value">2–4</span>
+              <span class="paint-facts__label" data-i18n="paintingsFact2Label">недели на создание</span>
             </li>
-
             <li>
-              <div class="feature__iconbox">
-                <svg class="feature__icon" aria-label="диаграмма" width="70px" height="70px">
-                  <use href="./images/features.svg#icon-3"></use>
-                </svg>
-              </div>
-              <h3 class="feature__subtitle" id="featureSubtitle-3">Гарантированная стерильность</h3>
-              <p class="text__feature" id="featureText-3">Одноразовые расходные материалы, стерильное оборудование.</p>
+              <span class="paint-facts__value" data-i18n="paintingsFact3Value">Масло</span>
+              <span class="paint-facts__label" data-i18n="paintingsFact3Label">не выгорает, в отличие от печати</span>
             </li>
+          </ul>
+        </div>
 
-            <li>
-              <div class="feature__iconbox">
-                <svg class="feature__icon" aria-label="космонавт" width="70px" height="70px">
-                  <use href="./images/features.svg#icon-4"></use>
-                </svg>
+        <div class="paint-carousel" data-carousel>
+          <ul class="paint-track" data-carousel-track tabindex="0" aria-label="Коллекция картин"
+            data-i18n-aria="paintingsTrackLabel">
+            <li class="paint-slide">
+              <a class="paint-card" href="/paintings/product/1">
+                <div class="paint-card__frame"><img src="paintings/img/CoCreation/1.webp" alt="CoCreation" width="1025" height="1280" loading="lazy" decoding="async"></div>
+                <div class="paint-card__body">
+                  <h3 class="paint-card__name">CoCreation</h3>
+                  <p class="paint-card__price">$550</p>
+                  <p class="paint-card__meta">Omni · 40 × 50 <span data-i18n="unitCm">см</span></p>
+                </div>
+              </a>
+            </li>
+            <li class="paint-slide">
+              <a class="paint-card" href="/paintings/product/7">
+                <div class="paint-card__frame"><img src="paintings/img/PointOfPower/1.webp" alt="Point of Power" width="906" height="1280" loading="lazy" decoding="async"></div>
+                <div class="paint-card__body">
+                  <h3 class="paint-card__name">Point of Power</h3>
+                  <p class="paint-card__price">$500</p>
+                  <p class="paint-card__meta">Omni · 50 × 70 <span data-i18n="unitCm">см</span></p>
+                </div>
+              </a>
+            </li>
+            <li class="paint-slide">
+              <a class="paint-card" href="/paintings/product/2">
+                <div class="paint-card__frame"><img src="paintings/img/Cowabunga/1.webp" alt="Cowabunga!" width="851" height="1280" loading="lazy" decoding="async"></div>
+                <div class="paint-card__body">
+                  <h3 class="paint-card__name">Cowabunga!</h3>
+                  <p class="paint-card__price">$350</p>
+                  <p class="paint-card__meta">Omni · 20 × 30 <span data-i18n="unitCm">см</span></p>
+                </div>
+              </a>
+            </li>
+            <li class="paint-slide">
+              <a class="paint-card" href="/paintings/product/3">
+                <div class="paint-card__frame"><img src="paintings/img/Dolphin/1.webp" alt="The Dolphin" width="720" height="1280" loading="lazy" decoding="async"></div>
+                <div class="paint-card__body">
+                  <h3 class="paint-card__name">The Dolphin</h3>
+                  <p class="paint-card__price">$350</p>
+                  <p class="paint-card__meta">Omni · 20 × 30 <span data-i18n="unitCm">см</span></p>
+                </div>
+              </a>
+            </li>
+            <li class="paint-slide">
+              <a class="paint-card" href="/paintings/product/6">
+                <div class="paint-card__frame"><img src="paintings/img/PineApple/1.webp" alt="The Pineapple" width="1280" height="1280" loading="lazy" decoding="async"></div>
+                <div class="paint-card__body">
+                  <h3 class="paint-card__name">The Pineapple</h3>
+                  <p class="paint-card__price">$300</p>
+                  <p class="paint-card__meta"><span data-i18n="artistAnastasia">Анастасия Володина</span> · 30 × 30 <span data-i18n="unitCm">см</span></p>
+                </div>
+              </a>
+            </li>
+            <li class="paint-slide">
+              <a class="paint-card" href="/paintings/product/9">
+                <div class="paint-card__frame"><img src="paintings/img/TechnoLights/1.webp" alt="Techno Lights" width="741" height="1280" loading="lazy" decoding="async"></div>
+                <div class="paint-card__body">
+                  <h3 class="paint-card__name">Techno Lights</h3>
+                  <p class="paint-card__price">$350</p>
+                  <p class="paint-card__meta">Omni · 20 × 30 <span data-i18n="unitCm">см</span></p>
+                </div>
+              </a>
+            </li>
+            <li class="paint-slide">
+              <a class="paint-card" href="/paintings/product/4">
+                <div class="paint-card__frame"><img src="paintings/img/JoyInMultidimensionalReality/1.webp" alt="Joy in Multidimensional Reality" width="783" height="1063" loading="lazy" decoding="async"></div>
+                <div class="paint-card__body">
+                  <h3 class="paint-card__name">Joy in Multidimensional Reality</h3>
+                  <p class="paint-card__price">$250</p>
+                  <p class="paint-card__meta">Omni · 30 × 30 <span data-i18n="unitCm">см</span></p>
+                </div>
+              </a>
+            </li>
+            <li class="paint-slide">
+              <a class="paint-card" href="/paintings/product/8">
+                <div class="paint-card__frame"><img src="paintings/img/SunnyKid/1.webp" alt="Sunny Kid" width="1030" height="1280" loading="lazy" decoding="async"></div>
+                <div class="paint-card__body">
+                  <h3 class="paint-card__name">Sunny Kid</h3>
+                  <p class="paint-card__price">$250</p>
+                  <p class="paint-card__meta">Omni · Ø 40 <span data-i18n="unitCm">см</span></p>
+                </div>
+              </a>
+            </li>
+            <li class="paint-slide">
+              <a class="paint-card" href="/paintings/product/10">
+                <div class="paint-card__frame"><img src="paintings/img/WarmDream/1.webp" alt="Warm Dream" width="720" height="1280" loading="lazy" decoding="async"></div>
+                <div class="paint-card__body">
+                  <h3 class="paint-card__name">Warm Dream</h3>
+                  <p class="paint-card__price">$100</p>
+                  <p class="paint-card__meta">Omni · 10 × 12 <span data-i18n="unitCm">см</span></p>
+                </div>
+              </a>
+            </li>
+            <li class="paint-slide">
+              <a class="paint-card is-sold" href="/paintings/product/5">
+                <div class="paint-card__frame">
+                  <img src="paintings/img/MasterOfLights/1.webp" alt="Master of Lights" width="720" height="1280" loading="lazy" decoding="async">
+                  <span class="paint-card__tag" data-i18n="paintingsSold">Продано</span>
+                </div>
+                <div class="paint-card__body">
+                  <h3 class="paint-card__name">Master of Lights</h3>
+                  <p class="paint-card__price">$100</p>
+                  <p class="paint-card__meta">Omni · 15 × 15 <span data-i18n="unitCm">см</span></p>
+                </div>
+              </a>
+            </li>
+            <li class="paint-slide">
+              <a class="paint-more" href="/paintings/">
+                <span class="paint-more__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                </span>
+                <span class="paint-more__text" data-i18n="paintingsAll">Вся коллекция</span>
+              </a>
+            </li>
+          </ul>
+
+          <div class="paint-footer">
+            <div class="paint-progress" aria-hidden="true"><span data-carousel-progress></span></div>
+            <div class="paint-nav">
+              <button type="button" class="paint-nav__btn" data-carousel-prev aria-label="Предыдущие картины"
+                data-i18n-aria="paintingsPrev">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+              </button>
+              <button type="button" class="paint-nav__btn" data-carousel-next aria-label="Следующие картины"
+                data-i18n-aria="paintingsNext">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="paint-actions">
+          <a class="hp-btn hp-btn--light" href="/paintings/" data-i18n="paintingsAll">Вся коллекция</a>
+          <a class="hp-btn hp-btn--ghost-light" href="https://www.instagram.com/cowabunga_tattoo/" target="_blank"
+            rel="noopener" data-i18n="paintingsOrder">Заказать картину</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT + WHY US ============ -->
+    <section class="hp-section hp-about reveal" id="about" aria-labelledby="aboutHeading">
+      <div class="hp-wrap about-grid">
+        <div class="about-media">
+          <!-- Painting in progress at the studio: muted loop, loaded only near the viewport (js/home.js) -->
+          <video class="about-video" data-lazy-video muted loop playsinline preload="none"
+            poster="images/paint/studio-painting-poster.jpg" width="672" height="1264" aria-hidden="true">
+            <source data-src="images/paint/studio-painting.mp4" type="video/mp4">
+          </video>
+          <button type="button" class="about-video-toggle" data-video-toggle aria-pressed="false" hidden
+            aria-label="Пауза видео" data-i18n-aria="aboutVideoPause">
+            <svg class="about-video-toggle__pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12" /></svg>
+            <svg class="about-video-toggle__play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" /></svg>
+          </button>
+          <div class="about-badge">
+            <span class="about-badge__num">9+</span>
+            <span class="about-badge__text" data-i18n="aboutBadgeText">лет в тату-индустрии</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="hp-eyebrow" id="aboutTitle" data-i18n="aboutTitle">О нас</p>
+          <h2 class="hp-title" id="aboutHeading" data-i18n="aboutHeading">Авторская тату-студия в Киеве</h2>
+          <p class="hp-lead" data-i18n="aboutLead">Мы работаем с осознанным подходом: обсуждаем идею на консультации, создаём уникальный эскиз и подбираем размер и место так, чтобы татуировка выглядела гармонично и оставалась с вами на всю жизнь.</p>
+
+          <ul class="about-chips">
+            <li id="aboutList-1" data-i18n="aboutListTitleFirst">Осознанный подход</li>
+            <li id="aboutList-2" data-i18n="aboutListTitleSecond">Творим с любовью</li>
+            <li id="aboutList-3" data-i18n="aboutListTitleThird">Создаем уникальные эскизы</li>
+            <li id="aboutList-4" data-i18n="aboutListTitleFour">Картины на заказ</li>
+          </ul>
+
+          <ul class="about-features">
+            <li class="about-feature">
+              <span class="about-feature__icon" aria-hidden="true"><svg><use href="./images/features.svg#icon-1"></use></svg></span>
+              <div>
+                <h3 class="about-feature__title" id="featureSubtitle-1" data-i18n="featureSubtitleFirst">Качественные материалы и оборудование</h3>
+                <p class="about-feature__text" id="featureText-1" data-i18n="featureTextFirst">Так как для нас важен хороший результат, мы используем самые современные и качественные материалы.</p>
               </div>
-              <h3 class="feature__subtitle" id="featureSubtitle-4">Консультация <br> Тату-мастера</h3>
-              <p class="text__feature link__feature" id="featureText-4">Ознакомтесь с подробностями консультации и
-                ценами
-              </p> <a class="feature__link-here" href="./price.html" id="featureText-5">здесь</a>
+            </li>
+            <li class="about-feature">
+              <span class="about-feature__icon" aria-hidden="true"><svg><use href="./images/features.svg#icon-3"></use></svg></span>
+              <div>
+                <h3 class="about-feature__title" id="featureSubtitle-3" data-i18n="featureSubtitleThird">Гарантированная стерильность</h3>
+                <p class="about-feature__text" id="featureText-3" data-i18n="featureTextThird">Одноразовые расходные материалы, стерильное оборудование.</p>
+              </div>
+            </li>
+            <li class="about-feature">
+              <span class="about-feature__icon" aria-hidden="true"><svg><use href="./images/features.svg#icon-2"></use></svg></span>
+              <div>
+                <h3 class="about-feature__title" id="featureSubtitle-2" data-i18n="featureSubtitleSecond">Предварительная запись на ближайшее время</h3>
+                <p class="about-feature__text i18n-pre" id="featureText-2" data-i18n="featureTextSecond">Оставьте заявку в Instagram — менеджер подберет для вас удобное время для записи.<br>Для эффективной работы с тату рекомендуем воздержаться от употребления алкогольных и наркотических веществ за 24 часа до сеанса.</p>
+              </div>
+            </li>
+            <li class="about-feature">
+              <span class="about-feature__icon" aria-hidden="true"><svg><use href="./images/features.svg#icon-4"></use></svg></span>
+              <div>
+                <h3 class="about-feature__title" id="featureSubtitle-4" data-i18n="featureSubtitleFour">Консультация тату-мастера</h3>
+                <p class="about-feature__text"><span id="featureText-4" data-i18n="featureTextFour">Ознакомьтесь с подробностями консультации и ценами</span> <a href="./price.html" id="featureText-5" data-i18n="featureTextAdd">здесь</a></p>
+              </div>
             </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <div class="container reveal" style="margin-top: 65px; margin-bottom: 100px;">
-      <h2 class="heading__about" id="servicesTitle" style="display: none;">Услуги</h2>
-      <div class="post-wrap">
-        <a href="#gallery" class="post-item-link">
-          <div class="post-item">
-            <div class="item-content">
-              <div class="item-body">
-                <h3 id="servicesSubtitle-1">Тату</h3>
-
-                <p id="servicesSubtitleText-1">Тату как искусство, самовыражение, украшение своего тела становится все
-                  популярнее и популярнее. <br>Мы
-                  постараемся сделать этот процесс гармоничным, прислушиваемся к вашим пожеланиям, благодаря большому
-                  опыту, мы подберём правильное расположение и размер.</p>
-              </div>
-              <div class="item-footer">
-                <span class="link"><span id="more-1">Подробнее</span></span>
-              </div>
-            </div>
+    <!-- ============ SERVICES ============ -->
+    <section class="hp-section hp-services reveal" id="services" aria-labelledby="servicesHeading">
+      <div class="hp-wrap">
+        <div class="hp-head">
+          <div>
+            <p class="hp-eyebrow" id="servicesTitle" data-i18n="servicesTitle">Услуги</p>
+            <h2 class="hp-title" id="servicesHeading" data-i18n="servicesHeading">Что мы делаем</h2>
           </div>
-        </a>
+        </div>
 
-        <a href="/paintings/" class="post-item-link">
-          <div class="post-item">
-            <div class="item-content">
-              <div class="item-body">
-                <h3 id="servicesSubtitle-6">Картины на заказ</h3>
-
-                <p id="servicesSubtitleText-6">Творит художник-татуировщик, маслом на холсте, которая останется на века
-                  контрастной, насыщенной, с
-                  уникальными мазками, по желанию можно покрывать дамарным лаком, но обычно этот процесс происходит
-                  через
-                  3-6 месяцев, после создания картины. Масло в отличии от печати на холстах не выгорает, создаёт
-                  глубину,
-                  это прекрасный подарок для себя, либо человека, которому вы хотите сделать очень приятно. Цена
-                  стартует
-                  от 250$, срок создания произведения от 2 до 4 недель, зависит от размеров, и от загруженности
-                  объектами
-                  холст.</p>
-              </div>
-              <div class="item-footer">
-                <span class="link"><span id="more-6">Подробнее</span></span>
-              </div>
-            </div>
-          </div>
-        </a>
-
-        <a href="#gallery" class="post-item-link">
-          <div class="post-item">
-            <div class="item-content">
-              <div class="item-body">
-                <h3 id="servicesSubtitle-3">Создание эскизов</h3>
-
-                <p id="servicesSubtitleText-3">Производится после консультации с мастером, выслушиваем пожелания,
-                  подскажем как может быть лучше.
-                  Эффективнее будет, если вы заранее выберете примеры тату и стилей.</p>
-              </div>
-              <div class="item-footer">
-                <span class="link"><span id="more-3">Подробнее</span></span>
-              </div>
-            </div>
-          </div>
-        </a>
-
-        <a href="#FAQ" class="post-item-link">
-          <div class="post-item">
-            <div class="item-content">
-              <div class="item-body">
-                <h3 id="servicesSubtitle-5">Заживление</h3>
-
-                <p id="servicesSubtitleText-5">Производится несколькими методами, если у вас плотный, а особенно цветной
-                  вкрас, рекомендуем
-                  классический метод с пеленками, мазью либо кремом, для татуировок, графических и менее травматичных,
-                  используем заживляющую пленку, которую необходимо носить 4-5 дней.</p>
-              </div>
-              <div class="item-footer">
-                <span class="link"><span id="more-5">Подробнее</span></span>
-              </div>
-            </div>
-          </div>
-        </a>
-
-        <a href="#gallery" class="post-item-link">
-          <div class="post-item">
-            <div class="item-content">
-              <div class="item-body">
-                <h3 id="servicesSubtitle-2">Коррекция</h3>
-
-                <p id="servicesSubtitleText-2">Требуется, если был неправильный уход за тату, если вы делали тату давно,
-                  некачественным пигментом,
-                  если мастер наносил пигмент в верхние слои кожи, после обновления эпидермиса, она стала прозрачной.
-                  <br>В нашей студии мы заносим пигмент в дерму, чтобы тату сохранилась навсегда, только качественными
-                  материалами.
-                </p>
-              </div>
-              <div class="item-footer">
-                <span class="link"><span id="more-2">Подробнее</span></span>
-              </div>
-            </div>
-          </div>
-        </a>
-
-        <a href="#gallery" class="post-item-link">
-          <div class="post-item">
-            <div class="item-content">
-              <div class="item-body">
-                <h3 id="servicesSubtitle-4">Перекрытие</h3>
-
-                <p id="servicesSubtitleText-4">Практикуется исправление и перекрытие тату, но стоит учитывать, что
-                  область
-                  вокруг старого рисунка
-                  может быть больше и потребовать несколько сеансов. <br> В некоторых случаях требуется лазерное
-                  высветление очень тёмных участков</p>
-              </div>
-              <div class="item-footer">
-                <span class="link"><span id="more-4">Подробнее</span></span>
-              </div>
-            </div>
-          </div>
-        </a>
-
+        <ol class="svc-grid">
+          <li class="svc-card">
+            <span class="svc-card__num" aria-hidden="true">01</span>
+            <h3 class="svc-card__title" id="servicesSubtitle-1" data-i18n="servicesSubtitleFirst">Тату</h3>
+            <p class="svc-card__text i18n-pre" id="servicesSubtitleText-1" data-i18n="servicesSubtitleTextFirst">Тату как искусство, самовыражение, украшение своего тела становится все популярнее и популярнее.<br>Мы постараемся сделать этот процесс гармоничным, прислушиваемся к вашим пожеланиям, благодаря большому опыту, мы подберём правильное расположение и размер.</p>
+            <a class="svc-card__link" href="#gallery"><span data-i18n="tatooBtn">Посмотреть наши работы</span></a>
+          </li>
+          <li class="svc-card">
+            <span class="svc-card__num" aria-hidden="true">02</span>
+            <h3 class="svc-card__title" id="servicesSubtitle-3" data-i18n="servicesSubtitleThird">Создание эскизов</h3>
+            <p class="svc-card__text i18n-pre" id="servicesSubtitleText-3" data-i18n="servicesSubtitleTextThird">Создание эскиза производится после консультации с мастером — выслушиваем пожелания, подскажем как может быть лучше. Эффективнее будет, если вы заранее выберете примеры тату и стилей.</p>
+          </li>
+          <li class="svc-card">
+            <span class="svc-card__num" aria-hidden="true">03</span>
+            <h3 class="svc-card__title" id="servicesSubtitle-2" data-i18n="servicesSubtitleSecond">Коррекция</h3>
+            <p class="svc-card__text i18n-pre" id="servicesSubtitleText-2" data-i18n="servicesSubtitleTextSecond">Коррекция необходима в случаях неправильного ухода за татуировкой либо давно выполненной. Так же с использованием низкокачественных пигментов или при нанесении мастером пигмента в верхние слои кожи. Так же, возможно, что после обновления эпидермиса татуировка стала менее заметной.<br>В нашей студии мы используем только высококачественные материалы и вводим пигмент в дерму, чтобы ваша татуировка стала вечной.</p>
+          </li>
+          <li class="svc-card">
+            <span class="svc-card__num" aria-hidden="true">04</span>
+            <h3 class="svc-card__title" id="servicesSubtitle-4" data-i18n="servicesSubtitleFour">Перекрытие</h3>
+            <p class="svc-card__text i18n-pre" id="servicesSubtitleText-4" data-i18n="servicesSubtitleTextFour">Практикуется исправление и перекрытие тату, но стоит учитывать, что область вокруг старого рисунка может быть больше и потребовать несколько сеансов.<br>В некоторых случаях требуется лазерное высветление очень тёмных участков.</p>
+          </li>
+          <li class="svc-card">
+            <span class="svc-card__num" aria-hidden="true">05</span>
+            <h3 class="svc-card__title" id="servicesSubtitle-5" data-i18n="servicesSubtitleFive">Заживление</h3>
+            <p class="svc-card__text i18n-pre" id="servicesSubtitleText-5" data-i18n="servicesSubtitleTextFive">Производится несколькими методами: если у вас плотный, а особенно цветной вкрас, рекомендуем классический метод с пеленками, мазью либо кремом. Для графических и менее травматичных татуировок используем заживляющую пленку, которую необходимо носить 4-5 дней.</p>
+            <a class="svc-card__link" href="#FAQ" data-open-faq="accordion-button-6"><span data-i18n="servicesLinkHealing">Как ухаживать за тату</span></a>
+          </li>
+          <li class="svc-card">
+            <span class="svc-card__num" aria-hidden="true">06</span>
+            <h3 class="svc-card__title" id="servicesSubtitle-6" data-i18n="servicesSubtitleSix">Картины на заказ</h3>
+            <p class="svc-card__text" id="servicesSubtitleText-6" data-i18n="servicesPaintingsShort">Тату-художник пишет картину маслом на холсте по вашей идее. Масло не выгорает и создаёт глубину — прекрасный подарок себе или близким. От 250 $, срок — от 2 до 4 недель.</p>
+            <a class="svc-card__link" href="#paintings"><span data-i18n="servicesLinkPaintings">Смотреть картины</span></a>
+          </li>
+        </ol>
       </div>
-    </div>
+    </section>
 
-    <section id="FAQ" class="reveal">
-      <div class="container2">
-        <h2 class="container2__title-faq" id="faqTitle">Ответы на актуальные вопросы, которые помогут вам <br>сделать
-          правильный выбор
-        </h2>
+    <!-- ============ FAQ ============ -->
+    <section id="FAQ" class="hp-section hp-faq reveal" aria-labelledby="faqTitle">
+      <div class="hp-wrap faq-grid">
+        <div class="faq-aside">
+          <div class="faq-head">
+            <p class="hp-eyebrow" data-i18n="faqEyebrow">Вопросы и ответы</p>
+            <h2 class="hp-title hp-title--sm" id="faqTitle" data-i18n="faqTitle">Ответы на актуальные вопросы, которые помогут вам сделать правильный выбор</h2>
+          </div>
+          <div class="faq-cta">
+            <p data-i18n="faqCtaText">Не нашли ответ? Напишите нам в Instagram — подскажем и подберём время для консультации.</p>
+            <a class="hp-btn hp-btn--light" href="https://www.instagram.com/cowabunga_tattoo/" target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="./images/icons.svg#icon-instagram"></use></svg>
+              <span data-i18n="faqCtaButton">Написать в Instagram</span>
+            </a>
+          </div>
+        </div>
 
         <div class="accordion">
           <div class="accordion-item">
             <button id="accordion-button-1" aria-expanded="false">
-              <span class="accordion-title" id="faqSubtitle-1">Сколько стоит сделать тату?</span>
+              <span class="accordion-title" id="faqSubtitle-1" data-i18n="faqSubtitle">Сколько стоит сделать тату?</span>
               <span class="icon" aria-hidden="true"></span>
             </button>
-
             <div class="accordion-content">
-              <p id="faqText-1">Стоимость любой татуировки начинается от 3000 грн. Конечная стоимость тату зависит от
-                объема
-                предстоящей работы и формируется после бесплатной консультации с мастером.</p>
+              <p id="faqText-1" data-i18n="faqText">Стоимость любой татуировки начинается от 3000 грн. Конечная стоимость тату зависит от объема предстоящей работы и формируется после бесплатной консультации с мастером.</p>
             </div>
           </div>
 
           <div class="accordion-item">
             <button id="accordion-button-2" aria-expanded="false">
-              <span class="accordion-title" id="faqSubtitle-2">Как мне подготовиться к сеансу тату?</span>
-              <span class="icon" aria-hidden="true"></span></button>
-
+              <span class="accordion-title" id="faqSubtitle-2" data-i18n="faqSubtitleSecond">Как мне подготовиться к сеансу тату?</span>
+              <span class="icon" aria-hidden="true"></span>
+            </button>
             <div class="accordion-content">
-              <p id="faqText-2">В первую очередь расслабьтесь и доверьтесь мастеру. Не стесняйтесь задавать вопросы —
-                как бы шаблонно
-                это не звуало, но татуировка останется с вами на всю жизнь. <br>Процесс нанесения тату легче переносится
-                на сытый желудок и отдохнувший в целом организм. <br>Рекомендуем также не употреблять алкоголь в ночь
-                перед посещением салона, т.к он увеличивает кровообращение и воспаление кожного покрова после прокола (
-                и также нехорошо способствует заживлению тату в течение последующих 24 часов ).</p>
+              <p id="faqText-2" data-i18n="faqTextSecond">В первую очередь расслабьтесь и доверьтесь мастеру. Не стесняйтесь задавать вопросы — как бы шаблонно это ни звучало, татуировка останется с вами на всю жизнь.<br>Процесс нанесения тату легче переносится на сытый желудок и отдохнувший в целом организм.<br>Рекомендуем также не употреблять алкоголь в ночь перед посещением салона, т.к. он увеличивает кровообращение и воспаление кожного покрова после прокола (и также плохо влияет на заживление тату в течение последующих 24 часов).</p>
             </div>
           </div>
 
           <div class="accordion-item">
             <button id="accordion-button-3" aria-expanded="false">
-              <span class="accordion-title" id="faqSubtitle-3">Безопасно ли набивать тату?</span>
-              <span class="icon" aria-hidden="true"></span></button>
+              <span class="accordion-title" id="faqSubtitle-3" data-i18n="faqSubtitleThird">Безопасно ли набивать тату?</span>
+              <span class="icon" aria-hidden="true"></span>
+            </button>
             <div class="accordion-content">
-              <p id="faqText-3">В нашей студии ваше доверие и здоровье, безопасность и качество тату имеют главную роль.
-                В процессе
-                нанесения тату, используются одноразовые иглы и расходные материалы. Иглы открываются непосредственно
-                перед сеансом и на ваших глазах. Также, после каждого сеанса проводится дезинфекция инструментов и
-                провертиривается помещение.</p>
+              <p id="faqText-3" data-i18n="faqTextThird">В нашей студии ваше доверие и здоровье, безопасность и качество тату имеют главную роль. В процессе нанесения тату используются одноразовые иглы и расходные материалы. Иглы открываются непосредственно перед сеансом и на ваших глазах. Также после каждого сеанса проводится дезинфекция инструментов и проветривается помещение.</p>
             </div>
           </div>
 
           <div class="accordion-item">
             <button id="accordion-button-4" aria-expanded="false">
-              <span class="accordion-title" id="faqSubtitle-4">Больно ли набивать тату?</span>
+              <span class="accordion-title" id="faqSubtitle-4" data-i18n="faqSubtitleFour">Больно ли набивать тату?</span>
               <span class="icon" aria-hidden="true"></span>
             </button>
-
             <div class="accordion-content">
-              <p id="faqText-4">Зависит от места нанесения тату, размера, стиля рисунка, а также от вашего болевого
-                порога.</p>
+              <p id="faqText-4" data-i18n="faqTextFour">Зависит от места нанесения тату, размера, стиля рисунка, а также от вашего болевого порога.</p>
             </div>
           </div>
 
           <div class="accordion-item">
             <button id="accordion-button-5" aria-expanded="false">
-              <span class="accordion-title" id="faqSubtitle-5">Вы можете исправить неудачную татуировку?</span>
+              <span class="accordion-title" id="faqSubtitle-5" data-i18n="faqSubtitleFive">Вы можете исправить неудачную татуировку?</span>
               <span class="icon" aria-hidden="true"></span>
             </button>
-
             <div class="accordion-content">
-              <p id="faqText-5">Да, практикуется исправление и перекрытие тату, но стоит учитывать, что область вокруг
-                старого рисунка
-                может быть больше и потребовать несколько сеансов. В некоторых случаях требуется лазерное высветление
-                очень тёмных участков.</p>
+              <p id="faqText-5" data-i18n="faqTextFive">Да, практикуется исправление и перекрытие тату, но стоит учитывать, что область вокруг старого рисунка может быть больше и потребовать несколько сеансов. В некоторых случаях требуется лазерное высветление очень тёмных участков.</p>
             </div>
           </div>
 
           <div class="accordion-item">
             <button id="accordion-button-6" aria-expanded="false">
-              <span class="accordion-title"><span id="faqSubtitle-6">Уход за новой татуировкой</span> <span
-                  class="faqSubtitle" id="faqSubtitle-7">/ ЗАЖИВЛЕНИЕ</span></span>
-              <span class="icon" aria-hidden="true"></span></button>
-
+              <span class="accordion-title"><span id="faqSubtitle-6" data-i18n="faqSubtitleSix">Уход за новой татуировкой</span> <span class="faqSubtitle" id="faqSubtitle-7" data-i18n="faqSubtitleSeven">/ ЗАЖИВЛЕНИЕ ТАТУ</span></span>
+              <span class="icon" aria-hidden="true"></span>
+            </button>
             <div class="accordion-content">
-              <p id="faqText-6">1. Через 3-4 часа снимите компресс сделанный мастером. В случае обильного выделения
-                лимфы из-под компресса или случайного отклеивания снимите его раньше.<br>
-                2. Тщательно промойте место нанесения теплой проточной водой с детским либо безсульфатным мылом (без
-                мочалок – только рукой).<br>
-                3. Промокните татуировку на сухо, чистым бумажным полотенцем (салфеткой), дайте коже подышать 5-10
-                минут.<br>
-                4. Протрите хлоргексидином, дайте обсохнуть.<br>
-                5. Нанесите не слишком большим слоем заживляющий крем, мазь "Бепантен" на татуировку.<br>
-                6. Зафиксируйте пластырем, либо обмотайте пищевой плёнкой новый компресс из одноразовой пеленки. Не
-                перетягивайте сильно.<br>
-                7. Меняйте компрессы 3 раза в день. (На протяжении 2.5 - 3 дней)<br>
-                8. После выполнения вышеописанных процедур от компресса можно отказаться. На место татуировки нужно
-                наносить крем, мазь тонким слоем в течении последующих 4-х дней. После чего на место нанесения ещё 7
-                дней можно наносить увлажняющий крем, либо кокосовое масло, старайтесь поддерживать тату в постоянно
-                увлажненном состоянии, таким образом на поверхности нанесения не сможет образоваться сухая корка, и ваша
-                татуировка красиво и быстрее заживёт. Чаще всего процесс заживления занимает 2 недели.<br>
-                <br>
-                *** На месте татуировки может появиться крупная шелуха с частицами пигмента, это нормально, это всего
-                лишь верхний слой кожи, который и так периодически отшелушивается. Категорически запрещается отдирать,
-                чесать, распаривать, скрабить и отшелушивать кожу, всё должно происходить естественным способом! Под
-                мертвым слоем кожи формируется новый, поверхностный слой. Старайтесь сильно не чесать заживающее место.
-                Во время сильного зуда и желания почесать тату, рекомендуется нанести тонкий слой увлажняющего крема,
-                также лёгким похлопыванием можно успокоить место.<br>
-                Этот процесс заживления позволит эффективно, максимально быстро и комфортно заживить вашу
-                татуировку.<br>
-                Знайте, лучше 3 раза в сутки выполнять эту процедуру, чем после 3-5 недель исправлять рисунок с выпавшим
-                пигментом, и опять терпеть боль, а также платить деньги (все возможные выпадения пигмента обычно
-                возникают из-за халатного отношения к заживлению).<br>
-                <br>
-                Отдельные моменты:<br>
-                Сауна, баня - через неделю, при условии закрытия тату полотенцем, чтобы не обжечь нежную кожу.<br>
-                Солнце и солярий - через неделю, при условии нанесения защитного крема;<br>
-                Спорт - с третьего дня, при условии, что место тату не трется, и после занятий спортом промывается и
-                увлажняется кремом.<br>
-                - Бассейн и водоемы - через 10-14 дней. Во время купания тату должна быть увлажнена мазью;<br>
-                - Алкоголь - В целом понижает иммунитет, подавляет регенеративные функции организма и препятствует
-                оттоку лимфы от места татуировки. Если уж его никак не избежать, то старайтесь употреблять крепкие
-                напитки. Большое количество пива может вызвать достаточно сильный отек.<br>
-                <br>
-                Возможные побочные эффекты:<br>
-                Повышение температуры, отеки и синяки, увеличение лимфоузлов, расположенных в непосредственной близости
-                от тату. Может наблюдаться стресс и повышенная раздражительность в первый день, лечится любым легким
-                успокоительным.
-              </p>
+              <p id="faqText-6" data-i18n="faqTextSix">1. Через 3-4 часа снимите компресс, сделанный мастером. В случае обильного выделения лимфы из-под компресса или случайного отклеивания снимите его раньше.<br>2. Тщательно промойте место нанесения теплой проточной водой с детским либо безсульфатным мылом (без мочалок – только рукой).<br>3. Промокните татуировку насухо чистым бумажным полотенцем (салфеткой), дайте коже подышать 5-10 минут.<br>4. Протрите хлоргексидином, дайте обсохнуть.<br>5. Нанесите не слишком большим слоем заживляющий крем, мазь «Бепантен» на татуировку.<br>6. Зафиксируйте пластырем либо обмотайте пищевой плёнкой новый компресс из одноразовой пеленки. Не перетягивайте сильно.<br>7. Меняйте компрессы 3 раза в день (на протяжении 2.5 - 3 дней).<br>8. После выполнения вышеописанных процедур от компресса можно отказаться. На место татуировки нужно наносить крем, мазь тонким слоем в течение последующих 4-х дней. После чего ещё 7 дней можно наносить увлажняющий крем либо кокосовое масло — старайтесь поддерживать тату в постоянно увлажненном состоянии, тогда на поверхности не образуется сухая корка и татуировка заживёт красиво и быстрее. Чаще всего процесс заживления занимает 2 недели.<br><br>*** На месте татуировки может появиться крупная шелуха с частицами пигмента — это нормально, это всего лишь верхний слой кожи, который и так периодически отшелушивается. Категорически запрещается отдирать, чесать, распаривать, скрабить и отшелушивать кожу, всё должно происходить естественным способом! Во время сильного зуда рекомендуется нанести тонкий слой увлажняющего крема, также лёгким похлопыванием можно успокоить место.<br>Знайте: лучше 3 раза в сутки выполнять эту процедуру, чем после 3-5 недель исправлять рисунок с выпавшим пигментом.<br><br>Отдельные моменты:<br>Сауна, баня — через неделю, при условии закрытия тату полотенцем.<br>Солнце и солярий — через неделю, при условии нанесения защитного крема.<br>Спорт — с третьего дня, при условии, что место тату не трется, а после занятий промывается и увлажняется кремом.<br>Бассейн и водоемы — через 10-14 дней. Во время купания тату должна быть увлажнена мазью.<br>Алкоголь — понижает иммунитет, подавляет регенеративные функции организма и препятствует оттоку лимфы от места татуировки.<br><br>Возможные побочные эффекты:<br>Повышение температуры, отеки и синяки, увеличение лимфоузлов, расположенных в непосредственной близости от тату.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- START Gallery -->
+    <!-- ============ CONTACTS (map + review) ============ -->
+    <section class="hp-section hp-contacts reveal" id="contacts" aria-labelledby="contactsTitle">
+      <div class="hp-wrap contacts-grid">
+        <div class="contacts-card">
+          <p class="hp-eyebrow" data-i18n="Contacts">Контакты</p>
+          <h2 class="hp-title" id="contactsTitle" data-i18n="contactsTitle">Ждём вас в студии</h2>
 
-    <section id="gallery" class="gallery__black">
-      <h1 class="visually-hidden">gallery</h1>
-      <div class="container">
-        <div id="image-gallery">
-          <div class="row">
-
-            <!-- 1 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/37.webp"><img src="images/inst/37.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
+          <ul class="contacts-info">
+            <li class="contacts-info__item">
+              <span class="contacts-info__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" /></svg>
+              </span>
+              <div>
+                <p class="contacts-info__label" data-i18n="contactsAddressLabel">Адрес</p>
+                <a class="contacts-info__value" data-map-link href="https://www.google.com/maps/@50.4588,30.4118,15z?hl=ru"
+                  target="_blank" rel="noopener nofollow noreferrer"><span data-i18n="footerAddress">Киев, Святошинский район</span></a>
               </div>
-            </div>
-
-            <!-- 2 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/1.webp"><img src="images/inst/1.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
+            </li>
+            <li class="contacts-info__item">
+              <span class="contacts-info__icon" aria-hidden="true">
+                <svg><use href="./images/icons.svg#icon-instagram"></use></svg>
+              </span>
+              <div>
+                <p class="contacts-info__label" data-i18n="contactsBookingLabel">Запись и вопросы</p>
+                <a class="contacts-info__value" href="https://www.instagram.com/cowabunga_tattoo/" target="_blank"
+                  rel="noopener">@cowabunga_tattoo</a>
               </div>
-            </div>
+            </li>
+          </ul>
 
-            <!-- 3 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/2.webp"><img src="images/inst/2.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
+          <a class="hp-btn hp-btn--dark" href="https://www.instagram.com/cowabunga_tattoo/" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="./images/icons.svg#icon-instagram"></use></svg>
+            <span data-i18n="contactsBook">Записаться в Instagram</span>
+          </a>
 
-            <!-- 4 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/10.webp"><img src="images/inst/10.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 5 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/4.webp"><img src="images/inst/4.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 6 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/11.webp"><img src="images/inst/11.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 7 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/6.webp"><img src="images/inst/6.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 8 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/12.webp"><img src="images/inst/12.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-
-            <!-- 9 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/3.webp"><img src="images/inst/3.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 10 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/21.webp"><img src="images/inst/21.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-
-            <!-- 11 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/26.webp"><img src="images/inst/26.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 12 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/5.webp"><img src="images/inst/5.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 13 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/8.webp"><img src="images/inst/8.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-
-            <!-- 14 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/25.webp"><img src="images/inst/25.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 15 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/38.webp"><img src="images/inst/38.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 16 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/13.webp"><img src="images/inst/13.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 17 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/14.webp"><img src="images/inst/14.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 18 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/15.webp"><img src="images/inst/15.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 19 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/22.webp"><img src="images/inst/22.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 20 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/17.webp"><img src="images/inst/17.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-
-            <!-- 21 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/19.webp"><img src="images/inst/19.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 22 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/20.webp"><img src="images/inst/20.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 23 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/23.webp"><img src="images/inst/23.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 24 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/29.webp"><img src="images/inst/29.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 25 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/18.webp"><img src="images/inst/18.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 26 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/36.webp"><img src="images/inst/36.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 27 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/16.webp"><img src="images/inst/16.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 28 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/34.webp"><img src="images/inst/34.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 29 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/9.webp"><img src="images/inst/9.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-
-            <!-- 30 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/35.webp"><img src="images/inst/35.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 31 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/30.webp"><img src="images/inst/30.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 32 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/27.webp"><img src="images/inst/27.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 33 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/28.webp"><img src="images/inst/28.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 34 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/31.webp"><img src="images/inst/31.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 35 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/33.webp"><img src="images/inst/33.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-            <!-- 36 -->
-            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 image">
-              <div class="img-wrapper">
-                <a href="images/inst/7.webp"><img src="images/inst/7.webp" class="img-responsive" loading="lazy"
-                    alt="SliderImage"></a>
-                <div class="img-overlay">
-                  <i class="fa fa-plus-circle" aria-hidden="true"></i>
-                </div>
-              </div>
-            </div>
-
-
-          </div><!-- End row -->
-        </div><!-- End image gallery -->
-        <!-- <a href="https://www.instagram.com/cowabunga_tattoo/" target="_blank">
-          <button style="display: flex;
-            justify-content: center;
-            align-items: center;width: auto;margin: 65px auto;" class="button__hero btn" type="button"
-            data-modal-open>Посмотреть больше работ в
-            Instagram</button>
-        </a> -->
-        <div class="pagination">
-          <a href="#image-gallery"><span class="custom page-button btn active2" data-page="1"></span></a>
-          <a href="#image-gallery"><span class="custom page-button btn" data-page="2"></span></a>
-          <a href="#image-gallery"><span class="custom page-button btn" data-page="3"></span></a>
-          <a href="#image-gallery"><span class="custom page-button btn" data-page="4"></span></a>
+          <div class="contacts-review" id="review">
+            <p class="contacts-review__title" id="reviewTitle" data-i18n="reviewTitle">Желаете оставить отзыв?</p>
+            <a class="contacts-review__link" id="reviewButton" data-i18n="reviewButton"
+              href="https://g.page/r/CZ-w0ZwrpWB0EB0/review" target="_blank" rel="noopener">Оставить отзыв</a>
+          </div>
         </div>
-      </div><!-- End container -->
-    </section>
 
-    <!-- END Gallery -->
-
-    <section class="section hero2">
-      <h1 class="visually-hidden">Google Map</h1>
-      <div class="container" id="contacts">
-        <!-- <h2 class="heading__about" id="contacts"></h2> -->
-        <iframe id="googleMap"
-          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7000!2d30.4118!3d50.4588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sru!2sua!4v1764230400000!5m2!1sru!2sua"
-          title="Святошинский район, Киев" class="googleIframe" allowfullscreen="" loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="contacts-map">
+          <iframe id="googleMap"
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7000!2d30.4118!3d50.4588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sru!2sua!4v1764230400000!5m2!1sru!2sua"
+            title="Cowabunga Tattoo на карте" data-i18n-title="mapTitle" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
       </div>
     </section>
   </main>
-
-  <section class="review reveal" id="review">
-    <h2 class="heading__about googleTitle" id="reviewTitle">Желаете оставить отзыв?</h2>
-    <a href="https://g.page/r/CZ-w0ZwrpWB0EB0/review" target="_blank" class="review__button active2"
-      id="reviewButton">Оставить отзыв</a>
-  </section>
 
   <footer class="footer" id="footerSection">
     <div class="footer__container container">
@@ -960,7 +636,7 @@
             <path
               d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
           </svg>
-          <span id="footerAddress">Киев, Святошинский район</span>
+          <span id="footerAddress" data-i18n="footerAddress">Киев, Святошинский район</span>
         </a>
       </address>
 
@@ -968,49 +644,50 @@
         <svg class="footer__cta-icon" width="20" height="20" aria-hidden="true">
           <use href="./images/icons.svg#icon-instagram"></use>
         </svg>
-        <span id="footerSocialText">Оставить заявку — в Instagram</span>
+        <span id="footerSocialText" data-i18n="footerSocialText">Оставить заявку — в Instagram</span>
       </a>
     </div>
 
     <div class="footer__qwertyStudio">
       <div class="footer__bottom container">
-        <p class="footer__rights"><span id="footerRights">Все права защищены </span><span id="year"></span></p>
+        <p class="footer__rights"><span id="footerRights" data-i18n="footerRights">Все права защищены </span><span id="year"></span></p>
         <span class="footer__dot" aria-hidden="true"></span>
         <p class="footer__rights"><span>cowabunga-tattoo.com</span></p>
         <span class="footer__dot" aria-hidden="true"></span>
-        <p class="footer__rights"><span id="footerDev-1">Сайт разработан</span>
+        <p class="footer__rights"><span id="footerDev-1" data-i18n="footerDev">Сайт разработан</span>
           <a class="footer__addInfo" href="https://qwertywebagency.com" target="_blank" rel="noopener">QWERTY</a>
-          <span id="footerDev-2">веб-студией</span>
+          <span id="footerDev-2" data-i18n="footerDevSecond">веб-студией</span>
         </p>
       </div>
     </div>
-
   </footer>
 
-  <div class='scrolltop'>
-    <div class='scroll iconScroll'><i class="fa fa-4x fa-angle-up"></i></div>
-  </div>
+  <button type="button" class="to-top" data-to-top aria-label="Наверх" data-i18n-aria="toTop">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6" /></svg>
+  </button>
 
   <div class="mob-menu is-hidden" data-menu>
     <div class="mob-menu-container" data-menu-close>
       <div class="mob-menu-nav">
-        <button type="button" class="mob-menu__close-button" aria-label="mob-menu">
-          <svg class="icon icon__menu-close">
-            <use href="./images/icons.svg#icon-close"></use>
-          </svg>
-        </button>
         <ul class="mob-menu__list lists">
-          <li><a href="/" class="mob-menu__link current-mob" id="mobMenu-1">Главная</a></li>
-          <li><a href="/price" class="mob-menu__link current-mob" id="mobMenu-2">Цены</a></li>
-          <li><a href="/paintings/" class="mob-menu__link current-mob" id="mobMenu-7">Картины</a></li>
-          <li><a href="/#gallery" class="mob-menu__link current-mob" id="mobMenu-3">Тату</a></li>
-          <li><a href="#footerSection" class="mob-menu__link current-mob" id="mobMenu-4">Контакты</a></li>
-          <li><a href="/#FAQ" class="mob-menu__link current-mob" id="mobMenu-5">Заживление</a></li>
-          <li><a href="/#review" class="mob-menu__link current-mob" id="mobMenu-6">Оставить отзыв</a></li>
+          <li><a href="/" class="mob-menu__link current-mob" id="mobMenu-1" data-i18n="mobMenu">Главная</a></li>
+          <li><a href="#gallery" class="mob-menu__link current-mob" id="mobMenu-3" data-i18n="mobMenuThird">Тату</a></li>
+          <li><a href="#paintings" class="mob-menu__link current-mob" id="mobMenu-7" data-i18n="mobMenuSeven">Картины</a></li>
+          <li><a href="/price" class="mob-menu__link current-mob" id="mobMenu-2" data-i18n="mobMenuSecond">Цены</a></li>
+          <li><a href="#FAQ" class="mob-menu__link current-mob" id="mobMenu-5" data-i18n="mobMenuFive"
+              data-open-faq="accordion-button-6">Заживление</a></li>
+          <li><a href="#contacts" class="mob-menu__link current-mob" id="mobMenu-4" data-i18n="mobMenuFour">Контакты</a></li>
+          <li><a href="#review" class="mob-menu__link current-mob" id="mobMenu-6" data-i18n="mobMenuSix">Оставить отзыв</a></li>
         </ul>
       </div>
 
       <div class="mob-menu-contact">
+        <div class="lang-switch lang-switch--menu" role="group" aria-label="Язык сайта" data-i18n-aria="langLabel">
+          <button type="button" class="lang-switch__btn" data-lang="uk" lang="uk" aria-pressed="false">UA</button>
+          <button type="button" class="lang-switch__btn" data-lang="ru" lang="ru" aria-pressed="false">RU</button>
+          <button type="button" class="lang-switch__btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+
         <ul class="mob-menu-contacts lists">
           <li class="mob-menu-contacts__item">
             <a href="https://www.instagram.com/cowabunga_tattoo/" class="mob-menu-contacts__tel" target="_blank"
@@ -1018,91 +695,41 @@
           </li>
         </ul>
 
-
         <ul class="mob-menu-social lists">
           <li class="mob-menu-social__item">
-            <a href="https://www.instagram.com/cowabunga_tattoo/" class="mob-menu-social__link"><img
-                src="/images/socials/Instagram.png" alt="Instagram" class="mob-menu__iconSocials"></a>
+            <a href="https://www.instagram.com/cowabunga_tattoo/" class="mob-menu-social__link" target="_blank"
+              rel="noopener"><img src="/images/socials/Instagram.png" alt="Instagram" class="mob-menu__iconSocials"></a>
           </li>
-
         </ul>
-
       </div>
     </div>
   </div>
 
+  <!-- Photo viewer for the portfolio (js/home.js) -->
+  <div class="lb" data-lightbox role="dialog" aria-modal="true" aria-hidden="true" aria-label="Просмотр фото"
+    data-i18n-aria="lbLabel">
+    <figure class="lb__stage" data-lb-stage>
+      <img class="lb__img" data-lb-img alt="">
+    </figure>
+    <p class="lb__counter" data-lb-counter aria-live="polite"></p>
+    <button type="button" class="lb__btn lb__close" data-lb-close aria-label="Закрыть" data-i18n-aria="lbClose">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+    </button>
+    <button type="button" class="lb__btn lb__prev" data-lb-prev aria-label="Предыдущее фото" data-i18n-aria="lbPrev">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+    </button>
+    <button type="button" class="lb__btn lb__next" data-lb-next aria-label="Следующее фото" data-i18n-aria="lbNext">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+  </div>
 
-
-  <!-- <div class="modal__backdrop is-hidden" data-modal>
-    <div class="modal" data-form-modal>
-      <button type="button" class="button__modal" data-modal-close>
-        <svg class="icon__close">
-          <use href="./images/icons.svg#icon-close"></use>
-        </svg>
-      </button>
-
-      <form method="POST" action="telegram.php"  
-          class="modal__form" name="modal__form" autocomplete="on">
-        <p class="modal__heading">Оставьте свои данные, мы вам перезвоним</p>
-        
-        <label class="modal__thumb">
-            <span class="modal__label">Имя</span>
-            <input class="modal__input" type="text" name="order-name" id="order-name"> 
-            <svg class="icon__modal-img">
-             <use href="./images/icons.svg#person"></use>  
-            </svg>       
-        </label>
-
-        <label class="modal__thumb">
-            <span class="modal__label">Телефон</span>
-            <input type="tel" name="order-tel" id="order-tel" class="modal__input"> 
-            <svg class="icon__modal-img" >
-                <use href="./images/icons.svg#icon-phoneblack"></use>  
-               </svg>       
-        </label>
-
-        <label class="modal__thumb">
-            <span class="modal__label">Почта</span>
-            <input type="email" name="order-mail" id="order-mail" class="modal__input">
-            <svg class="icon__modal-img">
-                <use href="./images/icons.svg#icon-emailblack"></use>  
-               </svg>      
-            </label>       
-
-        <label class="modal__thumb">
-            <span class="modal__label">Комментарий</span> 
-            <textarea name="modal-area" id="modal-area" 
-            placeholder="введите текст" class="modal__area"></textarea>
-        </label>
-
-        <label class="modal__thumb">
-            <input type="checkbox" name="modal__policy" id="modal__policy" 
-            class="modal__checkbox-input visually-hidden">
-             <svg class="icon__check modal-check">
-                        <use href="./images/icons.svg#icon-check"></use>
-                    </svg>
-                    <span class="form__agreement"> 
-                    Соглашаюсь с рассылкой и принимаю
-                    <a href="#" class="modal__link">Условия договора</a>
-                    </span>
-                </label>
-            <button type="submit" class="modal-button__btn">Отправить</button>
-    </form>
-    </div>
-  </div> -->
-
-  <script async src="./js/modal.js"></script>
-  <script async src="./js/menu.js"></script>
-  <script async defer src="./js/faq.js"></script>
-  <script async src="./js/scroll.js"></script>
-  <script defer src="./js/Languages.js"></script>
-  <script async src="./js/Slider.js"></script>
-  <script src="./js/Pagination.js"></script>
-  <script async src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
-  <script async src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="./js/lang.js"></script>
+  <script src="./js/Languages.js"></script>
+  <script src="./js/menu.js"></script>
+  <script src="./js/faq.js"></script>
+  <script src="./js/home.js"></script>
   <script src="./js/year.js"></script>
-  <script defer src="./js/modern-animations.js"></script>
-
+  <script src="./js/modern-animations.js"></script>
 </body>
 
 </html>
