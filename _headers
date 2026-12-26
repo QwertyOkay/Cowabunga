@@ -1,0 +1,6 @@
+# Netlify response headers.
+
+# The sitemap is for crawlers, not for search results. Without this, Search Console
+# lists it under "Crawled - currently not indexed". Google still reads the sitemap.
+/sitemap.xml
+  X-Robots-Tag: noindex

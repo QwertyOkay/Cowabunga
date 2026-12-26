@@ -1,7 +1,7 @@
 # Cowabunga Tattoo — cowabunga-tattoo.com
 
 Static site hosted on **Netlify** (deploys from this repository). Netlify ignores Apache `.htaccess`;
-redirect rules live in [`_redirects`](_redirects).
+redirect rules live in [`_redirects`](_redirects), response headers in [`_headers`](_headers).
 
 ## Languages and pages
 
